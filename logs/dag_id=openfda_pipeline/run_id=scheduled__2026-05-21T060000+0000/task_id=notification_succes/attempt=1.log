@@ -1,0 +1,23 @@
+[2026-05-22T07:59:30.493+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: openfda_pipeline.notification_succes scheduled__2026-05-21T06:00:00+00:00 [queued]>
+[2026-05-22T07:59:30.519+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: openfda_pipeline.notification_succes scheduled__2026-05-21T06:00:00+00:00 [queued]>
+[2026-05-22T07:59:30.520+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-05-22T07:59:30.559+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): notification_succes> on 2026-05-21 06:00:00+00:00
+[2026-05-22T07:59:30.580+0000] {standard_task_runner.py:60} INFO - Started process 17692 to run task
+[2026-05-22T07:59:30.586+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'openfda_pipeline', 'notification_succes', 'scheduled__2026-05-21T06:00:00+00:00', '--job-id', '69', '--raw', '--subdir', 'DAGS_FOLDER/openfda_pipeline.py', '--cfg-path', '/tmp/tmpfe2hobsr']
+[2026-05-22T07:59:30.592+0000] {standard_task_runner.py:88} INFO - Job 69: Subtask notification_succes
+[2026-05-22T07:59:30.798+0000] {task_command.py:423} INFO - Running <TaskInstance: openfda_pipeline.notification_succes scheduled__2026-05-21T06:00:00+00:00 [running]> on host ec373d8a7490
+[2026-05-22T07:59:31.008+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='openfda_pipeline' AIRFLOW_CTX_TASK_ID='notification_succes' AIRFLOW_CTX_EXECUTION_DATE='2026-05-21T06:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-05-21T06:00:00+00:00'
+[2026-05-22T07:59:31.011+0000] {logging_mixin.py:188} INFO - ============================================================
+[2026-05-22T07:59:31.012+0000] {logging_mixin.py:188} INFO - ✅ PIPELINE OPENFDA TERMINÉ — 2026-05-22 07:59:31
+[2026-05-22T07:59:31.013+0000] {logging_mixin.py:188} INFO - ============================================================
+[2026-05-22T07:59:31.014+0000] {logging_mixin.py:188} INFO - Étapes complétées :
+[2026-05-22T07:59:31.016+0000] {logging_mixin.py:188} INFO -   1. ✅ Ingestion API OpenFDA → MinIO (raw/)
+[2026-05-22T07:59:31.018+0000] {logging_mixin.py:188} INFO -   2. ✅ Vérification fichier MinIO
+[2026-05-22T07:59:31.019+0000] {logging_mixin.py:188} INFO -   3. ✅ Traitement Spark → MinIO (processed/)
+[2026-05-22T07:59:31.020+0000] {logging_mixin.py:188} INFO -   4. ✅ Chargement Snowflake RAW
+[2026-05-22T07:59:31.021+0000] {logging_mixin.py:188} INFO -   5. ✅ Transformations DBT → Snowflake ANALYTICS
+[2026-05-22T07:59:31.022+0000] {logging_mixin.py:188} INFO - ============================================================
+[2026-05-22T07:59:31.023+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-05-22T07:59:31.056+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=openfda_pipeline, task_id=notification_succes, execution_date=20260521T060000, start_date=20260522T075930, end_date=20260522T075931
+[2026-05-22T07:59:31.088+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-05-22T07:59:31.145+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

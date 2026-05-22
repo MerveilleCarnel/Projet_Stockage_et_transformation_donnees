@@ -1,0 +1,2136 @@
+[0m13:21:44.565567 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b7eb9043bb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b7eb6d55ed0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b7eb6d55de0>]}
+
+
+============================== 13:21:44.580125 | 1d349140-dc3c-4fda-8ec4-cd4f2b10712a ==============================
+[0m13:21:44.580125 [info ] [MainThread]: Running with dbt=1.7.0
+[0m13:21:44.582734 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': '/usr/app/dbt/logs', 'profiles_dir': '/root/.dbt', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'introspect': 'True', 'invocation_command': 'dbt deps --project-dir /usr/app/dbt --profiles-dir /root/.dbt', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m13:21:44.807144 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '1d349140-dc3c-4fda-8ec4-cd4f2b10712a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b7eb6d08460>]}
+[0m13:21:44.816892 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-ph1xk8mp'
+[0m13:21:44.820045 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m13:21:45.316376 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m13:21:45.322260 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m13:21:45.482416 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m13:21:45.523053 [info ] [MainThread]: Updating lock file in file path: /usr/app/dbt/package-lock.yml
+[0m13:21:45.537872 [debug] [MainThread]: Set downloads directory='/tmp/dbt-downloads-gfj4hxhw'
+[0m13:21:45.544574 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m13:21:57.619059 [info ] [MainThread]: Installed from version 1.1.1
+[0m13:21:57.628168 [info ] [MainThread]: Updated version available: 1.3.3
+[0m13:21:57.641570 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '1d349140-dc3c-4fda-8ec4-cd4f2b10712a', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b7eb6d55960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b7eb6d57a60>]}
+[0m13:21:57.656692 [info ] [MainThread]: 
+[0m13:21:57.671036 [info ] [MainThread]: Updates available for packages: ['dbt-labs/dbt_utils']                 
+Update your versions in packages.yml, then run dbt deps
+[0m13:21:57.690845 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 13.258933, "process_user_time": 5.059765, "process_kernel_time": 2.415813, "process_mem_max_rss": "94864", "process_out_blocks": "816", "process_in_blocks": "0"}
+[0m13:21:57.706962 [debug] [MainThread]: Command `dbt deps` succeeded at 13:21:57.706485 after 13.28 seconds
+[0m13:21:57.727554 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b7eb9043bb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b7eb6d08460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b7eb6d081c0>]}
+[0m13:21:57.751468 [debug] [MainThread]: Flushing usage events
+[0m13:25:08.159157 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c75a2f3b20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c758011f60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c758011e70>]}
+
+
+============================== 13:25:08.168448 | 7824e976-9cd8-48c0-9708-b1a11b864e93 ==============================
+[0m13:25:08.168448 [info ] [MainThread]: Running with dbt=1.7.0
+[0m13:25:08.170395 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/root/.dbt', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/usr/app/dbt/logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt run --project-dir /usr/app/dbt --profiles-dir /root/.dbt', 'send_anonymous_usage_stats': 'True'}
+[0m13:25:08.588296 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c758064580>]}
+[0m13:25:08.700364 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c752e40880>]}
+[0m13:25:08.702551 [info ] [MainThread]: Registered adapter: snowflake=1.7.0
+[0m13:25:08.747302 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m13:25:08.761346 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m13:25:08.762936 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c752df5090>]}
+[0m13:25:11.474958 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c751f422c0>]}
+[0m13:25:11.515673 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c752df71c0>]}
+[0m13:25:11.517385 [info ] [MainThread]: Found 6 models, 1 source, 0 exposures, 0 metrics, 544 macros, 0 groups, 0 semantic models
+[0m13:25:11.519964 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c752df6ec0>]}
+[0m13:25:11.524959 [info ] [MainThread]: 
+[0m13:25:11.527803 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m13:25:11.532500 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m13:25:11.535967 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m13:25:11.559585 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m13:25:11.562997 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m13:25:11.564478 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m13:25:11.565709 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m13:25:11.566973 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:25:11.567891 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:25:22.154175 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 11.0 seconds
+[0m13:25:22.161669 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m13:25:22.165875 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 11.0 seconds
+[0m13:25:22.175296 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m13:25:23.095616 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now create_OPENFDA_DW_ANALYTICS_RAW)
+[0m13:25:23.097066 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now create_OPENFDA_DW_ANALYTICS_ANALYTICS)
+[0m13:25:23.099113 [debug] [ThreadPool]: Creating schema "database: "OPENFDA_DW"
+schema: "ANALYTICS_RAW"
+"
+[0m13:25:23.101418 [debug] [ThreadPool]: Creating schema "database: "OPENFDA_DW"
+schema: "ANALYTICS_ANALYTICS"
+"
+[0m13:25:23.113823 [debug] [ThreadPool]: Using snowflake connection "create_OPENFDA_DW_ANALYTICS_RAW"
+[0m13:25:23.120327 [debug] [ThreadPool]: Using snowflake connection "create_OPENFDA_DW_ANALYTICS_ANALYTICS"
+[0m13:25:23.121901 [debug] [ThreadPool]: On create_OPENFDA_DW_ANALYTICS_RAW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "create_OPENFDA_DW_ANALYTICS_RAW"} */
+create schema if not exists OPENFDA_DW.ANALYTICS_RAW
+[0m13:25:23.124094 [debug] [ThreadPool]: On create_OPENFDA_DW_ANALYTICS_ANALYTICS: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "create_OPENFDA_DW_ANALYTICS_ANALYTICS"} */
+create schema if not exists OPENFDA_DW.ANALYTICS_ANALYTICS
+[0m13:25:23.125685 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:25:23.127271 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:25:25.222654 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 2.0 seconds
+[0m13:25:25.224448 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 2.0 seconds
+[0m13:25:25.226162 [debug] [ThreadPool]: On create_OPENFDA_DW_ANALYTICS_RAW: Close
+[0m13:25:25.228957 [debug] [ThreadPool]: On create_OPENFDA_DW_ANALYTICS_ANALYTICS: Close
+[0m13:25:25.899266 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_OPENFDA_DW_ANALYTICS_ANALYTICS, now list_OPENFDA_DW_ANALYTICS_RAW)
+[0m13:25:25.901264 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_OPENFDA_DW_ANALYTICS_RAW, now list_OPENFDA_DW_ANALYTICS_ANALYTICS)
+[0m13:25:25.919987 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_RAW"
+[0m13:25:25.924749 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_ANALYTICS"
+[0m13:25:25.926313 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_RAW"} */
+show terse objects in OPENFDA_DW.ANALYTICS_RAW limit 10000
+[0m13:25:25.927932 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_ANALYTICS"} */
+show terse objects in OPENFDA_DW.ANALYTICS_ANALYTICS limit 10000
+[0m13:25:25.929519 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:25:25.931669 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:25:26.857709 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 1.0 seconds
+[0m13:25:26.860832 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: Close
+[0m13:25:27.193026 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 1.0 seconds
+[0m13:25:27.195598 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: Close
+[0m13:25:27.463173 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c752df4a30>]}
+[0m13:25:27.466462 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:25:27.469345 [info ] [MainThread]: 
+[0m13:25:27.493338 [debug] [Thread-1 (]: Began running node model.openfda_dbt.stg_adverse_events
+[0m13:25:27.496479 [info ] [Thread-1 (]: 1 of 6 START sql view model ANALYTICS_RAW.stg_adverse_events ................... [RUN]
+[0m13:25:27.504119 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_ANALYTICS, now model.openfda_dbt.stg_adverse_events)
+[0m13:25:27.506521 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.stg_adverse_events
+[0m13:25:27.532634 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.stg_adverse_events"
+[0m13:25:27.558744 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (compile): 13:25:27.508182 => 13:25:27.558026
+[0m13:25:27.560674 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.stg_adverse_events
+[0m13:25:27.622158 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.stg_adverse_events"
+[0m13:25:27.665344 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.stg_adverse_events"
+[0m13:25:27.669924 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.stg_adverse_events"} */
+create or replace   view OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+  
+   as (
+    -- models/staging/stg_adverse_events.sql
+-- Vue de staging : nettoyage final et sélection des colonnes utiles
+
+WITH source AS (
+    SELECT * FROM OPENFDA_DW.RAW.adverse_events_raw
+),
+
+staged AS (
+    SELECT
+        -- Identifiants
+        report_id,
+        receive_date_formatted          AS event_date,
+        receive_year                    AS event_year,
+        receive_month                   AS event_month,
+        report_country,
+
+        -- Patient
+        patient_age,
+        patient_sex_label               AS patient_sex,
+        age_group,
+
+        -- Médicament
+        drug_name_clean                 AS drug_name,
+        drug_indication,
+        drug_route_label                AS drug_route,
+
+        -- Réaction
+        reaction_primary_clean          AS reaction_name,
+        reaction_outcome_label          AS reaction_outcome,
+        reaction_count,
+
+        -- Gravité
+        is_serious,
+        caused_death,
+        caused_hospitalization
+
+    FROM source
+    WHERE report_id IS NOT NULL
+)
+
+SELECT * FROM staged
+  );
+[0m13:25:27.672147 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:25:28.689673 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m13:25:28.755242 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (execute): 13:25:27.562129 => 13:25:28.754758
+[0m13:25:28.757366 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: Close
+[0m13:25:29.431804 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c750ac8fd0>]}
+[0m13:25:29.435314 [info ] [Thread-1 (]: 1 of 6 OK created sql view model ANALYTICS_RAW.stg_adverse_events .............. [[32mSUCCESS 1[0m in 1.93s]
+[0m13:25:29.439846 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.stg_adverse_events
+[0m13:25:29.444527 [debug] [Thread-3 (]: Began running node model.openfda_dbt.dim_date
+[0m13:25:29.445859 [debug] [Thread-4 (]: Began running node model.openfda_dbt.dim_drug
+[0m13:25:29.446938 [debug] [Thread-2 (]: Began running node model.openfda_dbt.dim_patient
+[0m13:25:29.448013 [debug] [Thread-1 (]: Began running node model.openfda_dbt.dim_reaction
+[0m13:25:29.456112 [info ] [Thread-3 (]: 2 of 6 START sql table model ANALYTICS_ANALYTICS.dim_date ...................... [RUN]
+[0m13:25:29.459879 [info ] [Thread-4 (]: 3 of 6 START sql table model ANALYTICS_ANALYTICS.dim_drug ...................... [RUN]
+[0m13:25:29.463011 [info ] [Thread-2 (]: 4 of 6 START sql table model ANALYTICS_ANALYTICS.dim_patient ................... [RUN]
+[0m13:25:29.465992 [info ] [Thread-1 (]: 5 of 6 START sql table model ANALYTICS_ANALYTICS.dim_reaction .................. [RUN]
+[0m13:25:29.471772 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_date'
+[0m13:25:29.473911 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_drug'
+[0m13:25:29.476497 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_RAW, now model.openfda_dbt.dim_patient)
+[0m13:25:29.480441 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.stg_adverse_events, now model.openfda_dbt.dim_reaction)
+[0m13:25:29.487751 [debug] [Thread-3 (]: Began compiling node model.openfda_dbt.dim_date
+[0m13:25:29.489722 [debug] [Thread-4 (]: Began compiling node model.openfda_dbt.dim_drug
+[0m13:25:29.571890 [debug] [Thread-2 (]: Began compiling node model.openfda_dbt.dim_patient
+[0m13:25:29.611005 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.dim_reaction
+[0m13:25:29.633633 [debug] [Thread-3 (]: Writing injected SQL for node "model.openfda_dbt.dim_date"
+[0m13:25:29.657887 [debug] [Thread-4 (]: Writing injected SQL for node "model.openfda_dbt.dim_drug"
+[0m13:25:29.678541 [debug] [Thread-2 (]: Writing injected SQL for node "model.openfda_dbt.dim_patient"
+[0m13:25:29.708346 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.dim_reaction"
+[0m13:25:29.748362 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (compile): 13:25:29.684770 => 13:25:29.747530
+[0m13:25:29.758130 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (compile): 13:25:29.659029 => 13:25:29.757553
+[0m13:25:29.758948 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.dim_reaction
+[0m13:25:29.761523 [debug] [Thread-2 (]: Began executing node model.openfda_dbt.dim_patient
+[0m13:25:29.763978 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (compile): 13:25:29.645414 => 13:25:29.763300
+[0m13:25:29.793394 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (compile): 13:25:29.613153 => 13:25:29.792839
+[0m13:25:29.816735 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.dim_reaction"
+[0m13:25:29.824166 [debug] [Thread-2 (]: Writing runtime sql for node "model.openfda_dbt.dim_patient"
+[0m13:25:29.825224 [debug] [Thread-4 (]: Began executing node model.openfda_dbt.dim_drug
+[0m13:25:29.826847 [debug] [Thread-3 (]: Began executing node model.openfda_dbt.dim_date
+[0m13:25:29.838450 [debug] [Thread-4 (]: Writing runtime sql for node "model.openfda_dbt.dim_drug"
+[0m13:25:29.850687 [debug] [Thread-3 (]: Writing runtime sql for node "model.openfda_dbt.dim_date"
+[0m13:25:29.861239 [debug] [Thread-2 (]: Using snowflake connection "model.openfda_dbt.dim_patient"
+[0m13:25:29.867109 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.dim_reaction"
+[0m13:25:29.872040 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_patient"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+         as
+        (-- models/marts/dim_patient.sql
+-- Table de dimension : profils patients
+
+WITH patients AS (
+    SELECT DISTINCT
+        patient_sex,
+        age_group
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+)
+
+SELECT
+    md5(cast(coalesce(cast(patient_sex as TEXT), '_dbt_utils_surrogate_key_null_') || '-' || coalesce(cast(age_group as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS patient_profile_id,
+    COALESCE(patient_sex, 'Unknown')    AS patient_sex,
+    COALESCE(age_group,   'Unknown')    AS age_group
+FROM patients
+        );
+[0m13:25:29.876066 [debug] [Thread-4 (]: Using snowflake connection "model.openfda_dbt.dim_drug"
+[0m13:25:29.877223 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_reaction"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+         as
+        (-- models/marts/dim_reaction.sql
+-- Table de dimension : types de réactions indésirables
+
+WITH reactions AS (
+    SELECT DISTINCT
+        reaction_name,
+        reaction_outcome
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE reaction_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(reaction_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS reaction_id,
+    reaction_name,
+    COALESCE(reaction_outcome, 'Unknown') AS reaction_outcome
+FROM reactions
+        );
+[0m13:25:29.880043 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m13:25:29.883297 [debug] [Thread-3 (]: Using snowflake connection "model.openfda_dbt.dim_date"
+[0m13:25:29.885208 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_drug"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+         as
+        (-- models/marts/dim_drug.sql
+-- Table de dimension : médicaments
+
+WITH drugs AS (
+    SELECT DISTINCT
+        drug_name,
+        drug_indication,
+        drug_route
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE drug_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(drug_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS drug_id,
+    drug_name,
+    COALESCE(drug_indication, 'Unknown')    AS drug_indication,
+    COALESCE(drug_route, 'Unknown')         AS drug_route
+FROM drugs
+        );
+[0m13:25:29.887016 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:25:29.895157 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_date"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+         as
+        (-- models/marts/dim_date.sql
+-- Table de dimension : dates des signalements
+
+WITH dates AS (
+    SELECT DISTINCT
+        event_date,
+        event_year,
+        event_month
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE event_date IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(event_date as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS date_id,
+    event_date,
+    event_year::INT                             AS year,
+    event_month::INT                            AS month,
+    MONTHNAME(event_date)                       AS month_name,
+    QUARTER(event_date)                         AS quarter,
+    DAYOFWEEK(event_date)                       AS day_of_week,
+    DAYNAME(event_date)                         AS day_name
+FROM dates
+        );
+[0m13:25:29.900173 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m13:25:29.908893 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m13:25:34.202418 [debug] [Thread-4 (]: Snowflake adapter: Snowflake query id: 01c47925-0001-c79a-0000-0002812ef181
+[0m13:25:34.205938 [debug] [Thread-4 (]: Snowflake adapter: Snowflake error: 100038 (22018): DML operation to table IY82940.OPENFDA_DW.ANALYTICS_ANALYTICS.DIM_DRUG failed on column DRUG_ROUTE with error: Numeric value 'Unknown' is not recognized
+[0m13:25:34.208888 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (execute): 13:25:29.831288 => 13:25:34.208407
+[0m13:25:34.210426 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: Close
+[0m13:25:34.268917 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 4.0 seconds
+[0m13:25:34.275608 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (execute): 13:25:29.839956 => 13:25:34.275070
+[0m13:25:34.277339 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: Close
+[0m13:25:34.348773 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 4.0 seconds
+[0m13:25:34.353521 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (execute): 13:25:29.765131 => 13:25:34.353279
+[0m13:25:34.355126 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: Close
+[0m13:25:34.433957 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 5.0 seconds
+[0m13:25:34.444001 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (execute): 13:25:29.799524 => 13:25:34.443268
+[0m13:25:34.447409 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: Close
+[0m13:25:34.590727 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c750ac8040>]}
+[0m13:25:34.593489 [debug] [Thread-4 (]: Database Error in model dim_drug (models/marts/dim_drug.sql)
+  100038 (22018): DML operation to table IY82940.OPENFDA_DW.ANALYTICS_ANALYTICS.DIM_DRUG failed on column DRUG_ROUTE with error: Numeric value 'Unknown' is not recognized
+  compiled Code at target/run/openfda_dbt/models/marts/dim_drug.sql
+[0m13:25:34.595249 [info ] [Thread-3 (]: 2 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_date ................. [[32mSUCCESS 1[0m in 5.12s]
+[0m13:25:34.599888 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c750acb910>]}
+[0m13:25:34.602854 [debug] [Thread-3 (]: Finished running node model.openfda_dbt.dim_date
+[0m13:25:34.605410 [error] [Thread-4 (]: 3 of 6 ERROR creating sql table model ANALYTICS_ANALYTICS.dim_drug ............. [[31mERROR[0m in 5.13s]
+[0m13:25:34.610517 [debug] [Thread-4 (]: Finished running node model.openfda_dbt.dim_drug
+[0m13:25:34.687355 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c752b276d0>]}
+[0m13:25:34.689046 [info ] [Thread-1 (]: 5 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_reaction ............. [[32mSUCCESS 1[0m in 5.21s]
+[0m13:25:34.691328 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.dim_reaction
+[0m13:25:34.738335 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7824e976-9cd8-48c0-9708-b1a11b864e93', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c750b386d0>]}
+[0m13:25:34.740166 [info ] [Thread-2 (]: 4 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_patient .............. [[32mSUCCESS 1[0m in 5.26s]
+[0m13:25:34.742210 [debug] [Thread-2 (]: Finished running node model.openfda_dbt.dim_patient
+[0m13:25:34.744920 [debug] [Thread-3 (]: Began running node model.openfda_dbt.fact_adverse_events
+[0m13:25:34.746439 [info ] [Thread-3 (]: 6 of 6 SKIP relation ANALYTICS_ANALYTICS.fact_adverse_events ................... [[33mSKIP[0m]
+[0m13:25:34.748449 [debug] [Thread-3 (]: Finished running node model.openfda_dbt.fact_adverse_events
+[0m13:25:34.753127 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:25:34.754538 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_reaction' was properly closed.
+[0m13:25:34.755919 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_patient' was properly closed.
+[0m13:25:34.757167 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_date' was properly closed.
+[0m13:25:34.758433 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_drug' was properly closed.
+[0m13:25:34.759850 [info ] [MainThread]: 
+[0m13:25:34.761383 [info ] [MainThread]: Finished running 1 view model, 5 table models in 0 hours 0 minutes and 23.23 seconds (23.23s).
+[0m13:25:34.764765 [debug] [MainThread]: Command end result
+[0m13:25:34.808623 [info ] [MainThread]: 
+[0m13:25:34.810830 [info ] [MainThread]: [31mCompleted with 1 error and 0 warnings:[0m
+[0m13:25:34.812875 [info ] [MainThread]: 
+[0m13:25:34.816249 [error] [MainThread]:   Database Error in model dim_drug (models/marts/dim_drug.sql)
+  100038 (22018): DML operation to table IY82940.OPENFDA_DW.ANALYTICS_ANALYTICS.DIM_DRUG failed on column DRUG_ROUTE with error: Numeric value 'Unknown' is not recognized
+  compiled Code at target/run/openfda_dbt/models/marts/dim_drug.sql
+[0m13:25:34.818886 [info ] [MainThread]: 
+[0m13:25:34.822183 [info ] [MainThread]: Done. PASS=4 WARN=0 ERROR=1 SKIP=1 TOTAL=6
+[0m13:25:34.828640 [debug] [MainThread]: Resource report: {"command_name": "run", "command_wall_clock_time": 26.785542, "process_user_time": 7.919025, "process_kernel_time": 0.773467, "process_mem_max_rss": "153928", "process_out_blocks": "5192", "command_success": false, "process_in_blocks": "0"}
+[0m13:25:34.830608 [debug] [MainThread]: Command `dbt run` failed at 13:25:34.830271 after 26.79 seconds
+[0m13:25:34.838202 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c75a2f3b20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c752956aa0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73c752e40880>]}
+[0m13:25:34.847694 [debug] [MainThread]: Flushing usage events
+[0m13:31:11.369189 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739b583bb80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739b3561f60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739b3561e70>]}
+
+
+============================== 13:31:11.377486 | 6404fac8-4d43-41bd-9777-6e74661d3251 ==============================
+[0m13:31:11.377486 [info ] [MainThread]: Running with dbt=1.7.0
+[0m13:31:11.379372 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': '/usr/app/dbt/logs', 'fail_fast': 'False', 'profiles_dir': '/root/.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt run --project-dir /usr/app/dbt --profiles-dir /root/.dbt', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m13:31:11.781752 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739b35b8580>]}
+[0m13:31:11.886985 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739af468880>]}
+[0m13:31:11.888694 [info ] [MainThread]: Registered adapter: snowflake=1.7.0
+[0m13:31:11.936951 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m13:31:12.983731 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m13:31:12.984997 [debug] [MainThread]: Partial parsing: updated file: openfda_dbt://models/marts/dim_drug.sql
+[0m13:31:13.196322 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739ade40ac0>]}
+[0m13:31:13.234299 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739adf96380>]}
+[0m13:31:13.235979 [info ] [MainThread]: Found 6 models, 1 source, 0 exposures, 0 metrics, 544 macros, 0 groups, 0 semantic models
+[0m13:31:13.237874 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739adfc3f70>]}
+[0m13:31:13.242841 [info ] [MainThread]: 
+[0m13:31:13.246506 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m13:31:13.250647 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m13:31:13.253113 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m13:31:13.296947 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m13:31:13.306902 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m13:31:13.308754 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m13:31:13.310362 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m13:31:13.311775 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:31:13.313194 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:31:16.373195 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 3.0 seconds
+[0m13:31:16.381299 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m13:31:16.585883 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 3.0 seconds
+[0m13:31:16.592424 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m13:31:17.134375 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now list_OPENFDA_DW_ANALYTICS_ANALYTICS)
+[0m13:31:17.135673 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now list_OPENFDA_DW_ANALYTICS_RAW)
+[0m13:31:17.146292 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_ANALYTICS"
+[0m13:31:17.149549 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_RAW"
+[0m13:31:17.150915 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_ANALYTICS"} */
+show terse objects in OPENFDA_DW.ANALYTICS_ANALYTICS limit 10000
+[0m13:31:17.152094 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_RAW"} */
+show terse objects in OPENFDA_DW.ANALYTICS_RAW limit 10000
+[0m13:31:17.153922 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:31:17.155452 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:31:17.511121 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m13:31:17.513723 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: Close
+[0m13:31:17.522488 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 0.0 seconds
+[0m13:31:17.525331 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: Close
+[0m13:31:17.617228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739ae07c280>]}
+[0m13:31:17.619382 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:31:17.621249 [info ] [MainThread]: 
+[0m13:31:17.634857 [debug] [Thread-1 (]: Began running node model.openfda_dbt.stg_adverse_events
+[0m13:31:17.637233 [info ] [Thread-1 (]: 1 of 6 START sql view model ANALYTICS_RAW.stg_adverse_events ................... [RUN]
+[0m13:31:17.640182 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_RAW, now model.openfda_dbt.stg_adverse_events)
+[0m13:31:17.642550 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.stg_adverse_events
+[0m13:31:17.655950 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.stg_adverse_events"
+[0m13:31:17.669081 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (compile): 13:31:17.643870 => 13:31:17.668571
+[0m13:31:17.670430 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.stg_adverse_events
+[0m13:31:17.709749 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.stg_adverse_events"
+[0m13:31:17.719700 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.stg_adverse_events"
+[0m13:31:17.721250 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.stg_adverse_events"} */
+create or replace   view OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+  
+   as (
+    -- models/staging/stg_adverse_events.sql
+-- Vue de staging : nettoyage final et sélection des colonnes utiles
+
+WITH source AS (
+    SELECT * FROM OPENFDA_DW.RAW.adverse_events_raw
+),
+
+staged AS (
+    SELECT
+        -- Identifiants
+        report_id,
+        receive_date_formatted          AS event_date,
+        receive_year                    AS event_year,
+        receive_month                   AS event_month,
+        report_country,
+
+        -- Patient
+        patient_age,
+        patient_sex_label               AS patient_sex,
+        age_group,
+
+        -- Médicament
+        drug_name_clean                 AS drug_name,
+        drug_indication,
+        drug_route_label                AS drug_route,
+
+        -- Réaction
+        reaction_primary_clean          AS reaction_name,
+        reaction_outcome_label          AS reaction_outcome,
+        reaction_count,
+
+        -- Gravité
+        is_serious,
+        caused_death,
+        caused_hospitalization
+
+    FROM source
+    WHERE report_id IS NOT NULL
+)
+
+SELECT * FROM staged
+  );
+[0m13:31:17.722557 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:31:18.192511 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m13:31:18.222964 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (execute): 13:31:17.671566 => 13:31:18.222095
+[0m13:31:18.225269 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: Close
+[0m13:31:18.309795 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739ac820b80>]}
+[0m13:31:18.311511 [info ] [Thread-1 (]: 1 of 6 OK created sql view model ANALYTICS_RAW.stg_adverse_events .............. [[32mSUCCESS 1[0m in 0.67s]
+[0m13:31:18.313396 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.stg_adverse_events
+[0m13:31:18.315770 [debug] [Thread-3 (]: Began running node model.openfda_dbt.dim_date
+[0m13:31:18.316419 [debug] [Thread-4 (]: Began running node model.openfda_dbt.dim_drug
+[0m13:31:18.316919 [debug] [Thread-2 (]: Began running node model.openfda_dbt.dim_patient
+[0m13:31:18.317596 [debug] [Thread-1 (]: Began running node model.openfda_dbt.dim_reaction
+[0m13:31:18.318495 [info ] [Thread-3 (]: 2 of 6 START sql table model ANALYTICS_ANALYTICS.dim_date ...................... [RUN]
+[0m13:31:18.320287 [info ] [Thread-4 (]: 3 of 6 START sql table model ANALYTICS_ANALYTICS.dim_drug ...................... [RUN]
+[0m13:31:18.324051 [info ] [Thread-2 (]: 4 of 6 START sql table model ANALYTICS_ANALYTICS.dim_patient ................... [RUN]
+[0m13:31:18.328953 [info ] [Thread-1 (]: 5 of 6 START sql table model ANALYTICS_ANALYTICS.dim_reaction .................. [RUN]
+[0m13:31:18.331870 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_date'
+[0m13:31:18.334386 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_drug'
+[0m13:31:18.336206 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_ANALYTICS, now model.openfda_dbt.dim_patient)
+[0m13:31:18.337900 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.stg_adverse_events, now model.openfda_dbt.dim_reaction)
+[0m13:31:18.339718 [debug] [Thread-3 (]: Began compiling node model.openfda_dbt.dim_date
+[0m13:31:18.344340 [debug] [Thread-4 (]: Began compiling node model.openfda_dbt.dim_drug
+[0m13:31:18.346150 [debug] [Thread-2 (]: Began compiling node model.openfda_dbt.dim_patient
+[0m13:31:18.347465 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.dim_reaction
+[0m13:31:18.353055 [debug] [Thread-3 (]: Writing injected SQL for node "model.openfda_dbt.dim_date"
+[0m13:31:18.361253 [debug] [Thread-4 (]: Writing injected SQL for node "model.openfda_dbt.dim_drug"
+[0m13:31:18.368306 [debug] [Thread-2 (]: Writing injected SQL for node "model.openfda_dbt.dim_patient"
+[0m13:31:18.375729 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.dim_reaction"
+[0m13:31:18.387284 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (compile): 13:31:18.354613 => 13:31:18.386686
+[0m13:31:18.388909 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (compile): 13:31:18.363084 => 13:31:18.388297
+[0m13:31:18.392511 [debug] [Thread-4 (]: Began executing node model.openfda_dbt.dim_drug
+[0m13:31:18.393889 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (compile): 13:31:18.348367 => 13:31:18.393126
+[0m13:31:18.395147 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (compile): 13:31:18.369648 => 13:31:18.394503
+[0m13:31:18.396432 [debug] [Thread-2 (]: Began executing node model.openfda_dbt.dim_patient
+[0m13:31:18.421384 [debug] [Thread-3 (]: Began executing node model.openfda_dbt.dim_date
+[0m13:31:18.424653 [debug] [Thread-4 (]: Writing runtime sql for node "model.openfda_dbt.dim_drug"
+[0m13:31:18.426636 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.dim_reaction
+[0m13:31:18.431610 [debug] [Thread-2 (]: Writing runtime sql for node "model.openfda_dbt.dim_patient"
+[0m13:31:18.436366 [debug] [Thread-3 (]: Writing runtime sql for node "model.openfda_dbt.dim_date"
+[0m13:31:18.443625 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.dim_reaction"
+[0m13:31:18.453271 [debug] [Thread-2 (]: Using snowflake connection "model.openfda_dbt.dim_patient"
+[0m13:31:18.455124 [debug] [Thread-4 (]: Using snowflake connection "model.openfda_dbt.dim_drug"
+[0m13:31:18.457438 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_patient"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+         as
+        (-- models/marts/dim_patient.sql
+-- Table de dimension : profils patients
+
+WITH patients AS (
+    SELECT DISTINCT
+        patient_sex,
+        age_group
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+)
+
+SELECT
+    md5(cast(coalesce(cast(patient_sex as TEXT), '_dbt_utils_surrogate_key_null_') || '-' || coalesce(cast(age_group as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS patient_profile_id,
+    COALESCE(patient_sex, 'Unknown')    AS patient_sex,
+    COALESCE(age_group,   'Unknown')    AS age_group
+FROM patients
+        );
+[0m13:31:18.461851 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.dim_reaction"
+[0m13:31:18.464961 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_drug"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+         as
+        (-- models/marts/dim_drug.sql
+-- Table de dimension : médicaments
+
+WITH drugs AS (
+    SELECT DISTINCT
+        drug_name,
+        drug_indication,
+        CAST(drug_route AS VARCHAR) AS drug_route
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE drug_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(drug_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS drug_id,
+    drug_name,
+    COALESCE(drug_indication, 'Unknown')    AS drug_indication,
+    COALESCE(drug_route, 'Unknown')         AS drug_route
+FROM drugs
+        );
+[0m13:31:18.468113 [debug] [Thread-3 (]: Using snowflake connection "model.openfda_dbt.dim_date"
+[0m13:31:18.469384 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m13:31:18.470742 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_reaction"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+         as
+        (-- models/marts/dim_reaction.sql
+-- Table de dimension : types de réactions indésirables
+
+WITH reactions AS (
+    SELECT DISTINCT
+        reaction_name,
+        reaction_outcome
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE reaction_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(reaction_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS reaction_id,
+    reaction_name,
+    COALESCE(reaction_outcome, 'Unknown') AS reaction_outcome
+FROM reactions
+        );
+[0m13:31:18.472199 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m13:31:18.474577 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_date"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+         as
+        (-- models/marts/dim_date.sql
+-- Table de dimension : dates des signalements
+
+WITH dates AS (
+    SELECT DISTINCT
+        event_date,
+        event_year,
+        event_month
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE event_date IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(event_date as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS date_id,
+    event_date,
+    event_year::INT                             AS year,
+    event_month::INT                            AS month,
+    MONTHNAME(event_date)                       AS month_name,
+    QUARTER(event_date)                         AS quarter,
+    DAYOFWEEK(event_date)                       AS day_of_week,
+    DAYNAME(event_date)                         AS day_name
+FROM dates
+        );
+[0m13:31:18.479570 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:31:18.486509 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m13:31:19.307738 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m13:31:19.311920 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (execute): 13:31:18.438563 => 13:31:19.311617
+[0m13:31:19.313448 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: Close
+[0m13:31:19.326354 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m13:31:19.330599 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (execute): 13:31:18.433102 => 13:31:19.330353
+[0m13:31:19.332234 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: Close
+[0m13:31:19.529412 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739ade3f790>]}
+[0m13:31:19.533735 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739aca2c760>]}
+[0m13:31:19.532041 [info ] [Thread-3 (]: 2 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_date ................. [[32mSUCCESS 1[0m in 1.20s]
+[0m13:31:19.535374 [info ] [Thread-1 (]: 5 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_reaction ............. [[32mSUCCESS 1[0m in 1.20s]
+[0m13:31:19.537315 [debug] [Thread-3 (]: Finished running node model.openfda_dbt.dim_date
+[0m13:31:19.539730 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.dim_reaction
+[0m13:31:20.061029 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 2.0 seconds
+[0m13:31:20.068933 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (execute): 13:31:18.428191 => 13:31:20.068473
+[0m13:31:20.070561 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: Close
+[0m13:31:20.086929 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 2.0 seconds
+[0m13:31:20.090603 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (execute): 13:31:18.397829 => 13:31:20.090383
+[0m13:31:20.092039 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: Close
+[0m13:31:20.166476 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739aca2ce20>]}
+[0m13:31:20.169357 [info ] [Thread-2 (]: 4 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_patient .............. [[32mSUCCESS 1[0m in 1.83s]
+[0m13:31:20.173250 [debug] [Thread-2 (]: Finished running node model.openfda_dbt.dim_patient
+[0m13:31:20.177415 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739aca2ee90>]}
+[0m13:31:20.180513 [info ] [Thread-4 (]: 3 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_drug ................. [[32mSUCCESS 1[0m in 1.84s]
+[0m13:31:20.183462 [debug] [Thread-4 (]: Finished running node model.openfda_dbt.dim_drug
+[0m13:31:20.186439 [debug] [Thread-3 (]: Began running node model.openfda_dbt.fact_adverse_events
+[0m13:31:20.189222 [info ] [Thread-3 (]: 6 of 6 START sql table model ANALYTICS_ANALYTICS.fact_adverse_events ........... [RUN]
+[0m13:31:20.193745 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.dim_date, now model.openfda_dbt.fact_adverse_events)
+[0m13:31:20.195567 [debug] [Thread-3 (]: Began compiling node model.openfda_dbt.fact_adverse_events
+[0m13:31:20.204766 [debug] [Thread-3 (]: Writing injected SQL for node "model.openfda_dbt.fact_adverse_events"
+[0m13:31:20.218547 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.fact_adverse_events (compile): 13:31:20.197670 => 13:31:20.218149
+[0m13:31:20.219974 [debug] [Thread-3 (]: Began executing node model.openfda_dbt.fact_adverse_events
+[0m13:31:20.229797 [debug] [Thread-3 (]: Writing runtime sql for node "model.openfda_dbt.fact_adverse_events"
+[0m13:31:20.243352 [debug] [Thread-3 (]: Using snowflake connection "model.openfda_dbt.fact_adverse_events"
+[0m13:31:20.245370 [debug] [Thread-3 (]: On model.openfda_dbt.fact_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.fact_adverse_events"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.fact_adverse_events
+         as
+        (-- models/marts/fact_adverse_events.sql
+-- Table de faits centrale : signalements d'effets indésirables
+
+WITH events AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+),
+
+dim_drug AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+),
+
+dim_patient AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+),
+
+dim_reaction AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+),
+
+dim_date AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+)
+
+SELECT
+    -- Clé primaire
+    e.report_id,
+
+    -- Clés étrangères (jointures sur les dimensions)
+    d.drug_id,
+    p.patient_profile_id,
+    r.reaction_id,
+    dt.date_id,
+
+    -- Métriques
+    e.patient_age,
+    e.reaction_count,
+    e.report_country,
+
+    -- Indicateurs de gravité
+    e.is_serious,
+    e.caused_death,
+    e.caused_hospitalization,
+
+    -- Date de chargement
+    CURRENT_TIMESTAMP()                     AS loaded_at
+
+FROM events e
+
+LEFT JOIN dim_drug d
+    ON e.drug_name = d.drug_name
+
+LEFT JOIN dim_patient p
+    ON e.patient_sex = p.patient_sex
+    AND e.age_group  = p.age_group
+
+LEFT JOIN dim_reaction r
+    ON e.reaction_name = r.reaction_name
+
+LEFT JOIN dim_date dt
+    ON e.event_date = dt.event_date
+        );
+[0m13:31:20.248617 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m13:31:22.685326 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 2.0 seconds
+[0m13:31:22.697994 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.fact_adverse_events (execute): 13:31:20.221329 => 13:31:22.697591
+[0m13:31:22.700609 [debug] [Thread-3 (]: On model.openfda_dbt.fact_adverse_events: Close
+[0m13:31:22.877165 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6404fac8-4d43-41bd-9777-6e74661d3251', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739ac89a7d0>]}
+[0m13:31:22.883128 [info ] [Thread-3 (]: 6 of 6 OK created sql table model ANALYTICS_ANALYTICS.fact_adverse_events ...... [[32mSUCCESS 1[0m in 2.68s]
+[0m13:31:22.890592 [debug] [Thread-3 (]: Finished running node model.openfda_dbt.fact_adverse_events
+[0m13:31:22.906667 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:31:22.912746 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_patient' was properly closed.
+[0m13:31:22.914551 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_reaction' was properly closed.
+[0m13:31:22.916231 [debug] [MainThread]: Connection 'model.openfda_dbt.fact_adverse_events' was properly closed.
+[0m13:31:22.917735 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_drug' was properly closed.
+[0m13:31:22.919829 [info ] [MainThread]: 
+[0m13:31:22.922379 [info ] [MainThread]: Finished running 1 view model, 5 table models in 0 hours 0 minutes and 9.67 seconds (9.67s).
+[0m13:31:22.929558 [debug] [MainThread]: Command end result
+[0m13:31:22.965359 [info ] [MainThread]: 
+[0m13:31:22.968086 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m13:31:22.970353 [info ] [MainThread]: 
+[0m13:31:22.972697 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 TOTAL=6
+[0m13:31:22.978409 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 11.6701565, "process_user_time": 7.112191, "process_kernel_time": 0.96144, "process_mem_max_rss": "151992", "process_out_blocks": "5216", "process_in_blocks": "0"}
+[0m13:31:22.979911 [debug] [MainThread]: Command `dbt run` succeeded at 13:31:22.979713 after 11.67 seconds
+[0m13:31:22.981356 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739b583bb80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739ae386c50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7739b35b8580>]}
+[0m13:31:22.982825 [debug] [MainThread]: Flushing usage events
+[0m20:37:57.665770 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb958a3b80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb935bdfc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb935bded0>]}
+
+
+============================== 20:37:57.673926 | bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4 ==============================
+[0m20:37:57.673926 [info ] [MainThread]: Running with dbt=1.7.0
+[0m20:37:57.675649 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'profiles_dir': '/root/.dbt', 'log_path': '/usr/app/dbt/logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt run --project-dir /usr/app/dbt --profiles-dir /root/.dbt', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m20:37:58.338513 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb936105e0>]}
+[0m20:37:58.470626 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb93575090>]}
+[0m20:37:58.473272 [info ] [MainThread]: Registered adapter: snowflake=1.7.0
+[0m20:37:58.510551 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m20:37:59.823536 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m20:37:59.825273 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m20:37:59.840736 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8e0a8d30>]}
+[0m20:37:59.907239 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8e074160>]}
+[0m20:37:59.909472 [info ] [MainThread]: Found 6 models, 1 source, 0 exposures, 0 metrics, 544 macros, 0 groups, 0 semantic models
+[0m20:37:59.912483 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8e074100>]}
+[0m20:37:59.917442 [info ] [MainThread]: 
+[0m20:37:59.920997 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m20:37:59.924530 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m20:37:59.926988 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m20:37:59.965340 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m20:37:59.966112 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m20:37:59.967600 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m20:37:59.969052 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m20:37:59.970897 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:37:59.972343 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:38:03.257641 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 3.0 seconds
+[0m20:38:03.262188 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m20:38:03.273986 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 3.0 seconds
+[0m20:38:03.276947 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m20:38:03.349457 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now list_OPENFDA_DW_ANALYTICS_RAW)
+[0m20:38:03.351205 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now list_OPENFDA_DW_ANALYTICS_ANALYTICS)
+[0m20:38:03.368563 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_RAW"
+[0m20:38:03.372071 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_ANALYTICS"
+[0m20:38:03.373736 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_RAW"} */
+show terse objects in OPENFDA_DW.ANALYTICS_RAW limit 10000
+[0m20:38:03.375497 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_ANALYTICS"} */
+show terse objects in OPENFDA_DW.ANALYTICS_ANALYTICS limit 10000
+[0m20:38:03.377112 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:38:03.379411 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:38:03.800909 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m20:38:03.805465 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: Close
+[0m20:38:04.423723 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 1.0 seconds
+[0m20:38:04.431446 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: Close
+[0m20:38:04.520275 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8e0742e0>]}
+[0m20:38:04.525149 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:38:04.529178 [info ] [MainThread]: 
+[0m20:38:04.560397 [debug] [Thread-1 (]: Began running node model.openfda_dbt.stg_adverse_events
+[0m20:38:04.564053 [info ] [Thread-1 (]: 1 of 6 START sql view model ANALYTICS_RAW.stg_adverse_events ................... [RUN]
+[0m20:38:04.569157 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_ANALYTICS, now model.openfda_dbt.stg_adverse_events)
+[0m20:38:04.572867 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.stg_adverse_events
+[0m20:38:04.598801 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.stg_adverse_events"
+[0m20:38:04.631354 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (compile): 20:38:04.576018 => 20:38:04.630469
+[0m20:38:04.633808 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.stg_adverse_events
+[0m20:38:04.694908 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.stg_adverse_events"
+[0m20:38:04.711996 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.stg_adverse_events"
+[0m20:38:04.714576 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.stg_adverse_events"} */
+create or replace   view OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+  
+   as (
+    -- models/staging/stg_adverse_events.sql
+-- Vue de staging : nettoyage final et sélection des colonnes utiles
+
+WITH source AS (
+    SELECT * FROM OPENFDA_DW.RAW.adverse_events_raw
+),
+
+staged AS (
+    SELECT
+        -- Identifiants
+        report_id,
+        receive_date_formatted          AS event_date,
+        receive_year                    AS event_year,
+        receive_month                   AS event_month,
+        report_country,
+
+        -- Patient
+        patient_age,
+        patient_sex_label               AS patient_sex,
+        age_group,
+
+        -- Médicament
+        drug_name_clean                 AS drug_name,
+        drug_indication,
+        drug_route_label                AS drug_route,
+
+        -- Réaction
+        reaction_primary_clean          AS reaction_name,
+        reaction_outcome_label          AS reaction_outcome,
+        reaction_count,
+
+        -- Gravité
+        is_serious,
+        caused_death,
+        caused_hospitalization
+
+    FROM source
+    WHERE report_id IS NOT NULL
+)
+
+SELECT * FROM staged
+  );
+[0m20:38:04.716411 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m20:38:05.342784 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m20:38:05.372820 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (execute): 20:38:04.635846 => 20:38:05.372581
+[0m20:38:05.374114 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: Close
+[0m20:38:05.443578 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8ca75cc0>]}
+[0m20:38:05.451237 [info ] [Thread-1 (]: 1 of 6 OK created sql view model ANALYTICS_RAW.stg_adverse_events .............. [[32mSUCCESS 1[0m in 0.88s]
+[0m20:38:05.457361 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.stg_adverse_events
+[0m20:38:05.463898 [debug] [Thread-3 (]: Began running node model.openfda_dbt.dim_date
+[0m20:38:05.466166 [debug] [Thread-4 (]: Began running node model.openfda_dbt.dim_drug
+[0m20:38:05.467557 [debug] [Thread-2 (]: Began running node model.openfda_dbt.dim_patient
+[0m20:38:05.469031 [debug] [Thread-1 (]: Began running node model.openfda_dbt.dim_reaction
+[0m20:38:05.471103 [info ] [Thread-3 (]: 2 of 6 START sql table model ANALYTICS_ANALYTICS.dim_date ...................... [RUN]
+[0m20:38:05.478756 [info ] [Thread-4 (]: 3 of 6 START sql table model ANALYTICS_ANALYTICS.dim_drug ...................... [RUN]
+[0m20:38:05.483014 [info ] [Thread-2 (]: 4 of 6 START sql table model ANALYTICS_ANALYTICS.dim_patient ................... [RUN]
+[0m20:38:05.488275 [info ] [Thread-1 (]: 5 of 6 START sql table model ANALYTICS_ANALYTICS.dim_reaction .................. [RUN]
+[0m20:38:05.494844 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_date'
+[0m20:38:05.499771 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_drug'
+[0m20:38:05.503367 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_RAW, now model.openfda_dbt.dim_patient)
+[0m20:38:05.507341 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.stg_adverse_events, now model.openfda_dbt.dim_reaction)
+[0m20:38:05.510602 [debug] [Thread-3 (]: Began compiling node model.openfda_dbt.dim_date
+[0m20:38:05.513902 [debug] [Thread-4 (]: Began compiling node model.openfda_dbt.dim_drug
+[0m20:38:05.522999 [debug] [Thread-2 (]: Began compiling node model.openfda_dbt.dim_patient
+[0m20:38:05.528266 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.dim_reaction
+[0m20:38:05.611853 [debug] [Thread-4 (]: Writing injected SQL for node "model.openfda_dbt.dim_drug"
+[0m20:38:05.615167 [debug] [Thread-3 (]: Writing injected SQL for node "model.openfda_dbt.dim_date"
+[0m20:38:05.623793 [debug] [Thread-2 (]: Writing injected SQL for node "model.openfda_dbt.dim_patient"
+[0m20:38:05.649158 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.dim_reaction"
+[0m20:38:05.690848 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (compile): 20:38:05.531614 => 20:38:05.689246
+[0m20:38:05.698237 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (compile): 20:38:05.561957 => 20:38:05.697304
+[0m20:38:05.699759 [debug] [Thread-3 (]: Began executing node model.openfda_dbt.dim_date
+[0m20:38:05.708337 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (compile): 20:38:05.586004 => 20:38:05.707568
+[0m20:38:05.714978 [debug] [Thread-4 (]: Began executing node model.openfda_dbt.dim_drug
+[0m20:38:05.728456 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (compile): 20:38:05.625951 => 20:38:05.727726
+[0m20:38:05.745655 [debug] [Thread-2 (]: Began executing node model.openfda_dbt.dim_patient
+[0m20:38:05.768421 [debug] [Thread-3 (]: Writing runtime sql for node "model.openfda_dbt.dim_date"
+[0m20:38:05.773269 [debug] [Thread-4 (]: Writing runtime sql for node "model.openfda_dbt.dim_drug"
+[0m20:38:05.775287 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.dim_reaction
+[0m20:38:05.783573 [debug] [Thread-2 (]: Writing runtime sql for node "model.openfda_dbt.dim_patient"
+[0m20:38:05.792482 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.dim_reaction"
+[0m20:38:05.801962 [debug] [Thread-3 (]: Using snowflake connection "model.openfda_dbt.dim_date"
+[0m20:38:05.804536 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_date"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+         as
+        (-- models/marts/dim_date.sql
+-- Table de dimension : dates des signalements
+
+WITH dates AS (
+    SELECT DISTINCT
+        event_date,
+        event_year,
+        event_month
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE event_date IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(event_date as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS date_id,
+    event_date,
+    event_year::INT                             AS year,
+    event_month::INT                            AS month,
+    MONTHNAME(event_date)                       AS month_name,
+    QUARTER(event_date)                         AS quarter,
+    DAYOFWEEK(event_date)                       AS day_of_week,
+    DAYNAME(event_date)                         AS day_name
+FROM dates
+        );
+[0m20:38:05.806961 [debug] [Thread-4 (]: Using snowflake connection "model.openfda_dbt.dim_drug"
+[0m20:38:05.811761 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.dim_reaction"
+[0m20:38:05.814220 [debug] [Thread-2 (]: Using snowflake connection "model.openfda_dbt.dim_patient"
+[0m20:38:05.818793 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m20:38:05.820853 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_drug"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+         as
+        (-- models/marts/dim_drug.sql
+-- Table de dimension : médicaments
+
+WITH drugs AS (
+    SELECT DISTINCT
+        drug_name,
+        drug_indication,
+        CAST(drug_route AS VARCHAR) AS drug_route
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE drug_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(drug_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS drug_id,
+    drug_name,
+    COALESCE(drug_indication, 'Unknown')    AS drug_indication,
+    COALESCE(drug_route, 'Unknown')         AS drug_route
+FROM drugs
+        );
+[0m20:38:05.823348 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_reaction"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+         as
+        (-- models/marts/dim_reaction.sql
+-- Table de dimension : types de réactions indésirables
+
+WITH reactions AS (
+    SELECT DISTINCT
+        reaction_name,
+        reaction_outcome
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE reaction_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(reaction_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS reaction_id,
+    reaction_name,
+    COALESCE(reaction_outcome, 'Unknown') AS reaction_outcome
+FROM reactions
+        );
+[0m20:38:05.824943 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_patient"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+         as
+        (-- models/marts/dim_patient.sql
+-- Table de dimension : profils patients
+
+WITH patients AS (
+    SELECT DISTINCT
+        patient_sex,
+        age_group
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+)
+
+SELECT
+    md5(cast(coalesce(cast(patient_sex as TEXT), '_dbt_utils_surrogate_key_null_') || '-' || coalesce(cast(age_group as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS patient_profile_id,
+    COALESCE(patient_sex, 'Unknown')    AS patient_sex,
+    COALESCE(age_group,   'Unknown')    AS age_group
+FROM patients
+        );
+[0m20:38:05.831323 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m20:38:05.833847 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m20:38:05.838300 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m20:38:06.941315 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m20:38:06.947248 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m20:38:06.950050 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m20:38:06.953010 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m20:38:06.959659 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (execute): 20:38:05.769149 => 20:38:06.958866
+[0m20:38:06.966179 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (execute): 20:38:05.786798 => 20:38:06.965925
+[0m20:38:06.972268 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (execute): 20:38:05.776947 => 20:38:06.971757
+[0m20:38:06.977832 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (execute): 20:38:05.717123 => 20:38:06.977509
+[0m20:38:06.979791 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: Close
+[0m20:38:06.981410 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: Close
+[0m20:38:06.983768 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: Close
+[0m20:38:06.985565 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: Close
+[0m20:38:07.052411 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8cc766b0>]}
+[0m20:38:07.064732 [info ] [Thread-4 (]: 3 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_drug ................. [[32mSUCCESS 1[0m in 1.55s]
+[0m20:38:07.079754 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8cdcd570>]}
+[0m20:38:07.082240 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8c17ffa0>]}
+[0m20:38:07.091744 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8ca81ba0>]}
+[0m20:38:07.093522 [debug] [Thread-4 (]: Finished running node model.openfda_dbt.dim_drug
+[0m20:38:07.099616 [info ] [Thread-2 (]: 4 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_patient .............. [[32mSUCCESS 1[0m in 1.58s]
+[0m20:38:07.105169 [info ] [Thread-1 (]: 5 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_reaction ............. [[32mSUCCESS 1[0m in 1.58s]
+[0m20:38:07.109862 [info ] [Thread-3 (]: 2 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_date ................. [[32mSUCCESS 1[0m in 1.60s]
+[0m20:38:07.115646 [debug] [Thread-2 (]: Finished running node model.openfda_dbt.dim_patient
+[0m20:38:07.118637 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.dim_reaction
+[0m20:38:07.121193 [debug] [Thread-3 (]: Finished running node model.openfda_dbt.dim_date
+[0m20:38:07.132080 [debug] [Thread-4 (]: Began running node model.openfda_dbt.fact_adverse_events
+[0m20:38:07.135124 [info ] [Thread-4 (]: 6 of 6 START sql table model ANALYTICS_ANALYTICS.fact_adverse_events ........... [RUN]
+[0m20:38:07.142026 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.dim_drug, now model.openfda_dbt.fact_adverse_events)
+[0m20:38:07.144768 [debug] [Thread-4 (]: Began compiling node model.openfda_dbt.fact_adverse_events
+[0m20:38:07.166591 [debug] [Thread-4 (]: Writing injected SQL for node "model.openfda_dbt.fact_adverse_events"
+[0m20:38:07.184477 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.fact_adverse_events (compile): 20:38:07.146268 => 20:38:07.184004
+[0m20:38:07.186329 [debug] [Thread-4 (]: Began executing node model.openfda_dbt.fact_adverse_events
+[0m20:38:07.195497 [debug] [Thread-4 (]: Writing runtime sql for node "model.openfda_dbt.fact_adverse_events"
+[0m20:38:07.211417 [debug] [Thread-4 (]: Using snowflake connection "model.openfda_dbt.fact_adverse_events"
+[0m20:38:07.213423 [debug] [Thread-4 (]: On model.openfda_dbt.fact_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.fact_adverse_events"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.fact_adverse_events
+         as
+        (-- models/marts/fact_adverse_events.sql
+-- Table de faits centrale : signalements d'effets indésirables
+
+WITH events AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+),
+
+dim_drug AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+),
+
+dim_patient AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+),
+
+dim_reaction AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+),
+
+dim_date AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+)
+
+SELECT
+    -- Clé primaire
+    e.report_id,
+
+    -- Clés étrangères (jointures sur les dimensions)
+    d.drug_id,
+    p.patient_profile_id,
+    r.reaction_id,
+    dt.date_id,
+
+    -- Métriques
+    e.patient_age,
+    e.reaction_count,
+    e.report_country,
+
+    -- Indicateurs de gravité
+    e.is_serious,
+    e.caused_death,
+    e.caused_hospitalization,
+
+    -- Date de chargement
+    CURRENT_TIMESTAMP()                     AS loaded_at
+
+FROM events e
+
+LEFT JOIN dim_drug d
+    ON e.drug_name = d.drug_name
+
+LEFT JOIN dim_patient p
+    ON e.patient_sex = p.patient_sex
+    AND e.age_group  = p.age_group
+
+LEFT JOIN dim_reaction r
+    ON e.reaction_name = r.reaction_name
+
+LEFT JOIN dim_date dt
+    ON e.event_date = dt.event_date
+        );
+[0m20:38:07.215866 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m20:38:09.338893 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 2.0 seconds
+[0m20:38:09.349071 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.fact_adverse_events (execute): 20:38:07.187936 => 20:38:09.348514
+[0m20:38:09.353444 [debug] [Thread-4 (]: On model.openfda_dbt.fact_adverse_events: Close
+[0m20:38:09.430076 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bd2ccf71-51ae-40e2-9c45-6ba703cc7ba4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8cc76170>]}
+[0m20:38:09.434025 [info ] [Thread-4 (]: 6 of 6 OK created sql table model ANALYTICS_ANALYTICS.fact_adverse_events ...... [[32mSUCCESS 1[0m in 2.29s]
+[0m20:38:09.439450 [debug] [Thread-4 (]: Finished running node model.openfda_dbt.fact_adverse_events
+[0m20:38:09.455795 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:38:09.459436 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_patient' was properly closed.
+[0m20:38:09.462873 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_reaction' was properly closed.
+[0m20:38:09.466255 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_date' was properly closed.
+[0m20:38:09.469945 [debug] [MainThread]: Connection 'model.openfda_dbt.fact_adverse_events' was properly closed.
+[0m20:38:09.474582 [info ] [MainThread]: 
+[0m20:38:09.480386 [info ] [MainThread]: Finished running 1 view model, 5 table models in 0 hours 0 minutes and 9.55 seconds (9.55s).
+[0m20:38:09.490035 [debug] [MainThread]: Command end result
+[0m20:38:09.565322 [info ] [MainThread]: 
+[0m20:38:09.569665 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m20:38:09.574035 [info ] [MainThread]: 
+[0m20:38:09.578225 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 TOTAL=6
+[0m20:38:09.582788 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 11.993822, "process_user_time": 7.320584, "process_kernel_time": 0.865014, "process_mem_max_rss": "147832", "process_in_blocks": "19104", "process_out_blocks": "5304"}
+[0m20:38:09.587190 [debug] [MainThread]: Command `dbt run` succeeded at 20:38:09.586795 after 12.00 seconds
+[0m20:38:09.589038 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb958a3b80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb8ca81ba0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ebb93575090>]}
+[0m20:38:09.590853 [debug] [MainThread]: Flushing usage events
+[0m09:55:36.435020 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2333603bb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2331315ff0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2331315f00>]}
+
+
+============================== 09:55:36.446748 | 30724a05-8fea-4774-8df4-037d0160a163 ==============================
+[0m09:55:36.446748 [info ] [MainThread]: Running with dbt=1.7.0
+[0m09:55:36.452005 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/root/.dbt', 'debug': 'False', 'fail_fast': 'False', 'log_path': '/usr/app/dbt/logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'invocation_command': 'dbt run --project-dir /usr/app/dbt --profiles-dir /root/.dbt', 'send_anonymous_usage_stats': 'True'}
+[0m09:55:37.447336 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2331368610>]}
+[0m09:55:37.709814 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f232c217130>]}
+[0m09:55:37.712823 [info ] [MainThread]: Registered adapter: snowflake=1.7.0
+[0m09:55:37.774518 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m09:55:41.099333 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m09:55:41.100627 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m09:55:41.108437 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2327d70d60>]}
+[0m09:55:41.313240 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2327d3c1c0>]}
+[0m09:55:41.318008 [info ] [MainThread]: Found 6 models, 1 source, 0 exposures, 0 metrics, 544 macros, 0 groups, 0 semantic models
+[0m09:55:41.322811 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2327d3c0d0>]}
+[0m09:55:41.335314 [info ] [MainThread]: 
+[0m09:55:41.344418 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m09:55:41.352734 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m09:55:41.365477 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m09:55:41.422410 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m09:55:41.423348 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m09:55:41.424515 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m09:55:41.426023 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m09:55:41.427376 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m09:55:41.428824 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m09:55:44.149589 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 3.0 seconds
+[0m09:55:44.156986 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m09:55:44.376320 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 3.0 seconds
+[0m09:55:44.388868 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m09:55:44.487659 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW_ANALYTICS_RAW'
+[0m09:55:44.489588 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now list_OPENFDA_DW_ANALYTICS_ANALYTICS)
+[0m09:55:44.523740 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_RAW"
+[0m09:55:44.522808 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_ANALYTICS"
+[0m09:55:44.525619 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_RAW"} */
+show terse objects in OPENFDA_DW.ANALYTICS_RAW limit 10000
+[0m09:55:44.528566 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_ANALYTICS"} */
+show terse objects in OPENFDA_DW.ANALYTICS_ANALYTICS limit 10000
+[0m09:55:44.530788 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m09:55:44.532743 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m09:55:44.796225 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m09:55:44.803607 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: Close
+[0m09:55:44.819829 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.0 seconds
+[0m09:55:44.826500 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: Close
+[0m09:55:44.927605 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2327d3c3d0>]}
+[0m09:55:44.932218 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m09:55:44.938220 [info ] [MainThread]: 
+[0m09:55:44.971852 [debug] [Thread-1 (]: Began running node model.openfda_dbt.stg_adverse_events
+[0m09:55:44.973096 [info ] [Thread-1 (]: 1 of 6 START sql view model ANALYTICS_RAW.stg_adverse_events ................... [RUN]
+[0m09:55:44.974986 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_RAW, now model.openfda_dbt.stg_adverse_events)
+[0m09:55:44.976422 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.stg_adverse_events
+[0m09:55:45.001889 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.stg_adverse_events"
+[0m09:55:45.048099 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (compile): 09:55:44.977433 => 09:55:45.047294
+[0m09:55:45.054664 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.stg_adverse_events
+[0m09:55:45.145418 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.stg_adverse_events"
+[0m09:55:45.166853 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.stg_adverse_events"
+[0m09:55:45.168672 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.stg_adverse_events"} */
+create or replace   view OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+  
+   as (
+    -- models/staging/stg_adverse_events.sql
+-- Vue de staging : nettoyage final et sélection des colonnes utiles
+
+WITH source AS (
+    SELECT * FROM OPENFDA_DW.RAW.adverse_events_raw
+),
+
+staged AS (
+    SELECT
+        -- Identifiants
+        report_id,
+        receive_date_formatted          AS event_date,
+        receive_year                    AS event_year,
+        receive_month                   AS event_month,
+        report_country,
+
+        -- Patient
+        patient_age,
+        patient_sex_label               AS patient_sex,
+        age_group,
+
+        -- Médicament
+        drug_name_clean                 AS drug_name,
+        drug_indication,
+        drug_route_label                AS drug_route,
+
+        -- Réaction
+        reaction_primary_clean          AS reaction_name,
+        reaction_outcome_label          AS reaction_outcome,
+        reaction_count,
+
+        -- Gravité
+        is_serious,
+        caused_death,
+        caused_hospitalization
+
+    FROM source
+    WHERE report_id IS NOT NULL
+)
+
+SELECT * FROM staged
+  );
+[0m09:55:45.170298 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:55:45.675797 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m09:55:45.733744 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (execute): 09:55:45.057559 => 09:55:45.733077
+[0m09:55:45.736204 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: Close
+[0m09:55:45.808137 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f232693b400>]}
+[0m09:55:45.813148 [info ] [Thread-1 (]: 1 of 6 OK created sql view model ANALYTICS_RAW.stg_adverse_events .............. [[32mSUCCESS 1[0m in 0.83s]
+[0m09:55:45.816142 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.stg_adverse_events
+[0m09:55:45.820377 [debug] [Thread-3 (]: Began running node model.openfda_dbt.dim_date
+[0m09:55:45.821633 [debug] [Thread-4 (]: Began running node model.openfda_dbt.dim_drug
+[0m09:55:45.828104 [info ] [Thread-4 (]: 3 of 6 START sql table model ANALYTICS_ANALYTICS.dim_drug ...................... [RUN]
+[0m09:55:45.831675 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_drug'
+[0m09:55:45.825262 [info ] [Thread-3 (]: 2 of 6 START sql table model ANALYTICS_ANALYTICS.dim_date ...................... [RUN]
+[0m09:55:45.822488 [debug] [Thread-2 (]: Began running node model.openfda_dbt.dim_patient
+[0m09:55:45.823572 [debug] [Thread-1 (]: Began running node model.openfda_dbt.dim_reaction
+[0m09:55:45.835220 [debug] [Thread-4 (]: Began compiling node model.openfda_dbt.dim_drug
+[0m09:55:45.838558 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now model.openfda_dbt.dim_date)
+[0m09:55:45.841884 [info ] [Thread-2 (]: 4 of 6 START sql table model ANALYTICS_ANALYTICS.dim_patient ................... [RUN]
+[0m09:55:45.847271 [info ] [Thread-1 (]: 5 of 6 START sql table model ANALYTICS_ANALYTICS.dim_reaction .................. [RUN]
+[0m09:55:45.873356 [debug] [Thread-3 (]: Began compiling node model.openfda_dbt.dim_date
+[0m09:55:45.886249 [debug] [Thread-4 (]: Writing injected SQL for node "model.openfda_dbt.dim_drug"
+[0m09:55:45.888471 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_ANALYTICS, now model.openfda_dbt.dim_patient)
+[0m09:55:45.890572 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.stg_adverse_events, now model.openfda_dbt.dim_reaction)
+[0m09:55:45.902569 [debug] [Thread-3 (]: Writing injected SQL for node "model.openfda_dbt.dim_date"
+[0m09:55:45.905239 [debug] [Thread-2 (]: Began compiling node model.openfda_dbt.dim_patient
+[0m09:55:45.909084 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.dim_reaction
+[0m09:55:45.935213 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.dim_reaction"
+[0m09:55:45.941736 [debug] [Thread-2 (]: Writing injected SQL for node "model.openfda_dbt.dim_patient"
+[0m09:55:45.944928 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (compile): 09:55:45.849988 => 09:55:45.944188
+[0m09:55:45.946919 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (compile): 09:55:45.891842 => 09:55:45.946158
+[0m09:55:45.951678 [debug] [Thread-4 (]: Began executing node model.openfda_dbt.dim_drug
+[0m09:55:45.954814 [debug] [Thread-3 (]: Began executing node model.openfda_dbt.dim_date
+[0m09:55:46.020147 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (compile): 09:55:45.919850 => 09:55:46.019339
+[0m09:55:46.155346 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (compile): 09:55:45.913183 => 09:55:46.154645
+[0m09:55:46.182240 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.dim_reaction
+[0m09:55:46.197848 [debug] [Thread-3 (]: Writing runtime sql for node "model.openfda_dbt.dim_date"
+[0m09:55:46.204970 [debug] [Thread-4 (]: Writing runtime sql for node "model.openfda_dbt.dim_drug"
+[0m09:55:46.208308 [debug] [Thread-2 (]: Began executing node model.openfda_dbt.dim_patient
+[0m09:55:46.236764 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.dim_reaction"
+[0m09:55:46.279722 [debug] [Thread-2 (]: Writing runtime sql for node "model.openfda_dbt.dim_patient"
+[0m09:55:46.320662 [debug] [Thread-4 (]: Using snowflake connection "model.openfda_dbt.dim_drug"
+[0m09:55:46.323740 [debug] [Thread-3 (]: Using snowflake connection "model.openfda_dbt.dim_date"
+[0m09:55:46.325825 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.dim_reaction"
+[0m09:55:46.344049 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_drug"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+         as
+        (-- models/marts/dim_drug.sql
+-- Table de dimension : médicaments
+
+WITH drugs AS (
+    SELECT DISTINCT
+        drug_name,
+        drug_indication,
+        CAST(drug_route AS VARCHAR) AS drug_route
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE drug_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(drug_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS drug_id,
+    drug_name,
+    COALESCE(drug_indication, 'Unknown')    AS drug_indication,
+    COALESCE(drug_route, 'Unknown')         AS drug_route
+FROM drugs
+        );
+[0m09:55:46.348737 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_date"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+         as
+        (-- models/marts/dim_date.sql
+-- Table de dimension : dates des signalements
+
+WITH dates AS (
+    SELECT DISTINCT
+        event_date,
+        event_year,
+        event_month
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE event_date IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(event_date as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS date_id,
+    event_date,
+    event_year::INT                             AS year,
+    event_month::INT                            AS month,
+    MONTHNAME(event_date)                       AS month_name,
+    QUARTER(event_date)                         AS quarter,
+    DAYOFWEEK(event_date)                       AS day_of_week,
+    DAYNAME(event_date)                         AS day_name
+FROM dates
+        );
+[0m09:55:46.352071 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_reaction"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+         as
+        (-- models/marts/dim_reaction.sql
+-- Table de dimension : types de réactions indésirables
+
+WITH reactions AS (
+    SELECT DISTINCT
+        reaction_name,
+        reaction_outcome
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE reaction_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(reaction_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS reaction_id,
+    reaction_name,
+    COALESCE(reaction_outcome, 'Unknown') AS reaction_outcome
+FROM reactions
+        );
+[0m09:55:46.354488 [debug] [Thread-2 (]: Using snowflake connection "model.openfda_dbt.dim_patient"
+[0m09:55:46.356190 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m09:55:46.359206 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m09:55:46.361775 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:55:46.364220 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_patient"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+         as
+        (-- models/marts/dim_patient.sql
+-- Table de dimension : profils patients
+
+WITH patients AS (
+    SELECT DISTINCT
+        patient_sex,
+        age_group
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+)
+
+SELECT
+    md5(cast(coalesce(cast(patient_sex as TEXT), '_dbt_utils_surrogate_key_null_') || '-' || coalesce(cast(age_group as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS patient_profile_id,
+    COALESCE(patient_sex, 'Unknown')    AS patient_sex,
+    COALESCE(age_group,   'Unknown')    AS age_group
+FROM patients
+        );
+[0m09:55:46.396099 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m09:55:47.504523 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m09:55:47.515304 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (execute): 09:55:46.219216 => 09:55:47.514131
+[0m09:55:47.518071 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: Close
+[0m09:55:47.573201 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m09:55:47.586782 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m09:55:47.594601 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (execute): 09:55:45.998672 => 09:55:47.594011
+[0m09:55:47.597521 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m09:55:47.612371 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (execute): 09:55:46.257299 => 09:55:47.611768
+[0m09:55:47.617488 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2326938670>]}
+[0m09:55:47.621327 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: Close
+[0m09:55:47.632170 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (execute): 09:55:45.956387 => 09:55:47.631369
+[0m09:55:47.634287 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: Close
+[0m09:55:47.637443 [info ] [Thread-1 (]: 5 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_reaction ............. [[32mSUCCESS 1[0m in 1.73s]
+[0m09:55:47.648551 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: Close
+[0m09:55:47.656004 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.dim_reaction
+[0m09:55:47.704905 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2326092b30>]}
+[0m09:55:47.708139 [info ] [Thread-3 (]: 2 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_date ................. [[32mSUCCESS 1[0m in 1.87s]
+[0m09:55:47.711320 [debug] [Thread-3 (]: Finished running node model.openfda_dbt.dim_date
+[0m09:55:47.723298 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f23246eb430>]}
+[0m09:55:47.726169 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f23246c9f60>]}
+[0m09:55:47.730344 [info ] [Thread-2 (]: 4 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_patient .............. [[32mSUCCESS 1[0m in 1.84s]
+[0m09:55:47.740088 [debug] [Thread-2 (]: Finished running node model.openfda_dbt.dim_patient
+[0m09:55:47.735041 [info ] [Thread-4 (]: 3 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_drug ................. [[32mSUCCESS 1[0m in 1.90s]
+[0m09:55:47.744766 [debug] [Thread-4 (]: Finished running node model.openfda_dbt.dim_drug
+[0m09:55:47.748154 [debug] [Thread-1 (]: Began running node model.openfda_dbt.fact_adverse_events
+[0m09:55:47.750452 [info ] [Thread-1 (]: 6 of 6 START sql table model ANALYTICS_ANALYTICS.fact_adverse_events ........... [RUN]
+[0m09:55:47.755504 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.dim_reaction, now model.openfda_dbt.fact_adverse_events)
+[0m09:55:47.757858 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.fact_adverse_events
+[0m09:55:47.768182 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.fact_adverse_events"
+[0m09:55:47.799378 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.fact_adverse_events (compile): 09:55:47.759670 => 09:55:47.798513
+[0m09:55:47.801683 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.fact_adverse_events
+[0m09:55:47.817087 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.fact_adverse_events"
+[0m09:55:47.858206 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.fact_adverse_events"
+[0m09:55:47.860690 [debug] [Thread-1 (]: On model.openfda_dbt.fact_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.fact_adverse_events"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.fact_adverse_events
+         as
+        (-- models/marts/fact_adverse_events.sql
+-- Table de faits centrale : signalements d'effets indésirables
+
+WITH events AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+),
+
+dim_drug AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+),
+
+dim_patient AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+),
+
+dim_reaction AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+),
+
+dim_date AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+)
+
+SELECT
+    -- Clé primaire
+    e.report_id,
+
+    -- Clés étrangères (jointures sur les dimensions)
+    d.drug_id,
+    p.patient_profile_id,
+    r.reaction_id,
+    dt.date_id,
+
+    -- Métriques
+    e.patient_age,
+    e.reaction_count,
+    e.report_country,
+
+    -- Indicateurs de gravité
+    e.is_serious,
+    e.caused_death,
+    e.caused_hospitalization,
+
+    -- Date de chargement
+    CURRENT_TIMESTAMP()                     AS loaded_at
+
+FROM events e
+
+LEFT JOIN dim_drug d
+    ON e.drug_name = d.drug_name
+
+LEFT JOIN dim_patient p
+    ON e.patient_sex = p.patient_sex
+    AND e.age_group  = p.age_group
+
+LEFT JOIN dim_reaction r
+    ON e.reaction_name = r.reaction_name
+
+LEFT JOIN dim_date dt
+    ON e.event_date = dt.event_date
+        );
+[0m09:55:47.863206 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m09:55:49.639263 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 2.0 seconds
+[0m09:55:49.691178 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.fact_adverse_events (execute): 09:55:47.803387 => 09:55:49.690460
+[0m09:55:49.712113 [debug] [Thread-1 (]: On model.openfda_dbt.fact_adverse_events: Close
+[0m09:55:49.793612 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '30724a05-8fea-4774-8df4-037d0160a163', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2327dbfb80>]}
+[0m09:55:49.805299 [info ] [Thread-1 (]: 6 of 6 OK created sql table model ANALYTICS_ANALYTICS.fact_adverse_events ...... [[32mSUCCESS 1[0m in 2.04s]
+[0m09:55:49.812008 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.fact_adverse_events
+[0m09:55:49.819151 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m09:55:49.824827 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_date' was properly closed.
+[0m09:55:49.826623 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_patient' was properly closed.
+[0m09:55:49.828918 [debug] [MainThread]: Connection 'model.openfda_dbt.fact_adverse_events' was properly closed.
+[0m09:55:49.830809 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_drug' was properly closed.
+[0m09:55:49.839987 [info ] [MainThread]: 
+[0m09:55:49.844431 [info ] [MainThread]: Finished running 1 view model, 5 table models in 0 hours 0 minutes and 8.49 seconds (8.49s).
+[0m09:55:49.851815 [debug] [MainThread]: Command end result
+[0m09:55:49.972351 [info ] [MainThread]: 
+[0m09:55:49.976404 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m09:55:49.980900 [info ] [MainThread]: 
+[0m09:55:49.985401 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 TOTAL=6
+[0m09:55:49.992928 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 13.708367, "process_user_time": 10.402089, "process_kernel_time": 2.252572, "process_mem_max_rss": "149376", "process_in_blocks": "70032", "process_out_blocks": "5656"}
+[0m09:55:49.995456 [debug] [MainThread]: Command `dbt run` succeeded at 09:55:49.995064 after 13.71 seconds
+[0m09:55:49.997878 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2333603bb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2324718760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f232c217130>]}
+[0m09:55:49.999981 [debug] [MainThread]: Flushing usage events
+[0m17:46:21.911902 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b96a5fbfb50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b96a3cddf90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b96a3cddea0>]}
+
+
+============================== 17:46:21.926812 | b5863b9f-3202-44b4-8891-4212f6d4091b ==============================
+[0m17:46:21.926812 [info ] [MainThread]: Running with dbt=1.7.0
+[0m17:46:21.932318 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/root/.dbt', 'debug': 'False', 'version_check': 'True', 'log_path': '/usr/app/dbt/logs', 'fail_fast': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'invocation_command': 'dbt run --project-dir /usr/app/dbt --profiles-dir /root/.dbt', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m17:46:22.589771 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b96a3d305b0>]}
+[0m17:46:22.809752 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b96a3c950c0>]}
+[0m17:46:22.813141 [info ] [MainThread]: Registered adapter: snowflake=1.7.0
+[0m17:46:22.865602 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m17:46:25.023070 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m17:46:25.024611 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m17:46:25.039634 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969e7a4d00>]}
+[0m17:46:25.099954 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969e76c160>]}
+[0m17:46:25.103832 [info ] [MainThread]: Found 6 models, 1 source, 0 exposures, 0 metrics, 544 macros, 0 groups, 0 semantic models
+[0m17:46:25.106538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969e76c070>]}
+[0m17:46:25.112390 [info ] [MainThread]: 
+[0m17:46:25.119614 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m17:46:25.126865 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m17:46:25.129940 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m17:46:25.190051 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m17:46:25.200987 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m17:46:25.201828 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m17:46:25.204761 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m17:46:25.209968 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:46:25.213109 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:46:28.550126 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 3.0 seconds
+[0m17:46:28.555033 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m17:46:28.643395 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 3.0 seconds
+[0m17:46:28.646725 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m17:46:28.706654 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now list_OPENFDA_DW_ANALYTICS_ANALYTICS)
+[0m17:46:28.708768 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now list_OPENFDA_DW_ANALYTICS_RAW)
+[0m17:46:28.728004 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_ANALYTICS"
+[0m17:46:28.733012 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_RAW"
+[0m17:46:28.734823 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_ANALYTICS"} */
+show terse objects in OPENFDA_DW.ANALYTICS_ANALYTICS limit 10000
+[0m17:46:28.736667 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_RAW"} */
+show terse objects in OPENFDA_DW.ANALYTICS_RAW limit 10000
+[0m17:46:28.738386 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:46:28.740244 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:46:29.022269 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.0 seconds
+[0m17:46:29.030300 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: Close
+[0m17:46:29.033427 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m17:46:29.041289 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: Close
+[0m17:46:29.102237 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969e76c220>]}
+[0m17:46:29.105040 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m17:46:29.107934 [info ] [MainThread]: 
+[0m17:46:29.126507 [debug] [Thread-1 (]: Began running node model.openfda_dbt.stg_adverse_events
+[0m17:46:29.128883 [info ] [Thread-1 (]: 1 of 6 START sql view model ANALYTICS_RAW.stg_adverse_events ................... [RUN]
+[0m17:46:29.133030 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_RAW, now model.openfda_dbt.stg_adverse_events)
+[0m17:46:29.135400 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.stg_adverse_events
+[0m17:46:29.152510 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.stg_adverse_events"
+[0m17:46:29.167202 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (compile): 17:46:29.137081 => 17:46:29.166375
+[0m17:46:29.169153 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.stg_adverse_events
+[0m17:46:29.248336 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.stg_adverse_events"
+[0m17:46:29.267720 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.stg_adverse_events"
+[0m17:46:29.269360 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.stg_adverse_events"} */
+create or replace   view OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+  
+   as (
+    -- models/staging/stg_adverse_events.sql
+-- Vue de staging : nettoyage final et sélection des colonnes utiles
+
+WITH source AS (
+    SELECT * FROM OPENFDA_DW.RAW.adverse_events_raw
+),
+
+staged AS (
+    SELECT
+        -- Identifiants
+        report_id,
+        receive_date_formatted          AS event_date,
+        receive_year                    AS event_year,
+        receive_month                   AS event_month,
+        report_country,
+
+        -- Patient
+        patient_age,
+        patient_sex_label               AS patient_sex,
+        age_group,
+
+        -- Médicament
+        drug_name_clean                 AS drug_name,
+        drug_indication,
+        drug_route_label                AS drug_route,
+
+        -- Réaction
+        reaction_primary_clean          AS reaction_name,
+        reaction_outcome_label          AS reaction_outcome,
+        reaction_count,
+
+        -- Gravité
+        is_serious,
+        caused_death,
+        caused_hospitalization
+
+    FROM source
+    WHERE report_id IS NOT NULL
+)
+
+SELECT * FROM staged
+  );
+[0m17:46:29.270894 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:46:29.798588 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m17:46:29.884228 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (execute): 17:46:29.170532 => 17:46:29.883611
+[0m17:46:29.887885 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: Close
+[0m17:46:29.964588 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969e7d72b0>]}
+[0m17:46:29.971510 [info ] [Thread-1 (]: 1 of 6 OK created sql view model ANALYTICS_RAW.stg_adverse_events .............. [[32mSUCCESS 1[0m in 0.83s]
+[0m17:46:29.981113 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.stg_adverse_events
+[0m17:46:29.987181 [debug] [Thread-3 (]: Began running node model.openfda_dbt.dim_date
+[0m17:46:29.989136 [debug] [Thread-4 (]: Began running node model.openfda_dbt.dim_drug
+[0m17:46:29.991613 [debug] [Thread-2 (]: Began running node model.openfda_dbt.dim_patient
+[0m17:46:29.993414 [debug] [Thread-1 (]: Began running node model.openfda_dbt.dim_reaction
+[0m17:46:29.996124 [info ] [Thread-3 (]: 2 of 6 START sql table model ANALYTICS_ANALYTICS.dim_date ...................... [RUN]
+[0m17:46:30.000737 [info ] [Thread-4 (]: 3 of 6 START sql table model ANALYTICS_ANALYTICS.dim_drug ...................... [RUN]
+[0m17:46:30.005555 [info ] [Thread-2 (]: 4 of 6 START sql table model ANALYTICS_ANALYTICS.dim_patient ................... [RUN]
+[0m17:46:30.009195 [info ] [Thread-1 (]: 5 of 6 START sql table model ANALYTICS_ANALYTICS.dim_reaction .................. [RUN]
+[0m17:46:30.013252 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_date'
+[0m17:46:30.017436 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_drug'
+[0m17:46:30.020075 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_ANALYTICS, now model.openfda_dbt.dim_patient)
+[0m17:46:30.023392 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.stg_adverse_events, now model.openfda_dbt.dim_reaction)
+[0m17:46:30.025701 [debug] [Thread-3 (]: Began compiling node model.openfda_dbt.dim_date
+[0m17:46:30.027475 [debug] [Thread-4 (]: Began compiling node model.openfda_dbt.dim_drug
+[0m17:46:30.029485 [debug] [Thread-2 (]: Began compiling node model.openfda_dbt.dim_patient
+[0m17:46:30.031630 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.dim_reaction
+[0m17:46:30.062936 [debug] [Thread-3 (]: Writing injected SQL for node "model.openfda_dbt.dim_date"
+[0m17:46:30.064612 [debug] [Thread-4 (]: Writing injected SQL for node "model.openfda_dbt.dim_drug"
+[0m17:46:30.071231 [debug] [Thread-2 (]: Writing injected SQL for node "model.openfda_dbt.dim_patient"
+[0m17:46:30.079655 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.dim_reaction"
+[0m17:46:30.088546 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (compile): 17:46:30.033217 => 17:46:30.087781
+[0m17:46:30.089920 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (compile): 17:46:30.065712 => 17:46:30.089297
+[0m17:46:30.091481 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (compile): 17:46:30.055811 => 17:46:30.090758
+[0m17:46:30.094124 [debug] [Thread-3 (]: Began executing node model.openfda_dbt.dim_date
+[0m17:46:30.096650 [debug] [Thread-2 (]: Began executing node model.openfda_dbt.dim_patient
+[0m17:46:30.097673 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (compile): 17:46:30.072324 => 17:46:30.097247
+[0m17:46:30.098835 [debug] [Thread-4 (]: Began executing node model.openfda_dbt.dim_drug
+[0m17:46:30.158391 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.dim_reaction
+[0m17:46:30.164522 [debug] [Thread-2 (]: Writing runtime sql for node "model.openfda_dbt.dim_patient"
+[0m17:46:30.178823 [debug] [Thread-3 (]: Writing runtime sql for node "model.openfda_dbt.dim_date"
+[0m17:46:30.184661 [debug] [Thread-4 (]: Writing runtime sql for node "model.openfda_dbt.dim_drug"
+[0m17:46:30.194813 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.dim_reaction"
+[0m17:46:30.205511 [debug] [Thread-2 (]: Using snowflake connection "model.openfda_dbt.dim_patient"
+[0m17:46:30.210091 [debug] [Thread-4 (]: Using snowflake connection "model.openfda_dbt.dim_drug"
+[0m17:46:30.216879 [debug] [Thread-3 (]: Using snowflake connection "model.openfda_dbt.dim_date"
+[0m17:46:30.219386 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_patient"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+         as
+        (-- models/marts/dim_patient.sql
+-- Table de dimension : profils patients
+
+WITH patients AS (
+    SELECT DISTINCT
+        patient_sex,
+        age_group
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+)
+
+SELECT
+    md5(cast(coalesce(cast(patient_sex as TEXT), '_dbt_utils_surrogate_key_null_') || '-' || coalesce(cast(age_group as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS patient_profile_id,
+    COALESCE(patient_sex, 'Unknown')    AS patient_sex,
+    COALESCE(age_group,   'Unknown')    AS age_group
+FROM patients
+        );
+[0m17:46:30.223259 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_drug"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+         as
+        (-- models/marts/dim_drug.sql
+-- Table de dimension : médicaments
+
+WITH drugs AS (
+    SELECT DISTINCT
+        drug_name,
+        drug_indication,
+        CAST(drug_route AS VARCHAR) AS drug_route
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE drug_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(drug_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS drug_id,
+    drug_name,
+    COALESCE(drug_indication, 'Unknown')    AS drug_indication,
+    COALESCE(drug_route, 'Unknown')         AS drug_route
+FROM drugs
+        );
+[0m17:46:30.228791 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_date"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+         as
+        (-- models/marts/dim_date.sql
+-- Table de dimension : dates des signalements
+
+WITH dates AS (
+    SELECT DISTINCT
+        event_date,
+        event_year,
+        event_month
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE event_date IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(event_date as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS date_id,
+    event_date,
+    event_year::INT                             AS year,
+    event_month::INT                            AS month,
+    MONTHNAME(event_date)                       AS month_name,
+    QUARTER(event_date)                         AS quarter,
+    DAYOFWEEK(event_date)                       AS day_of_week,
+    DAYNAME(event_date)                         AS day_name
+FROM dates
+        );
+[0m17:46:30.231235 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:46:30.242499 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m17:46:30.246413 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.dim_reaction"
+[0m17:46:30.248907 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m17:46:30.264915 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_reaction"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+         as
+        (-- models/marts/dim_reaction.sql
+-- Table de dimension : types de réactions indésirables
+
+WITH reactions AS (
+    SELECT DISTINCT
+        reaction_name,
+        reaction_outcome
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE reaction_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(reaction_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS reaction_id,
+    reaction_name,
+    COALESCE(reaction_outcome, 'Unknown') AS reaction_outcome
+FROM reactions
+        );
+[0m17:46:30.276223 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:46:31.199821 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m17:46:31.218392 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (execute): 17:46:30.180172 => 17:46:31.217735
+[0m17:46:31.234837 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: Close
+[0m17:46:31.228840 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m17:46:31.241538 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m17:46:31.243416 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m17:46:31.258810 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (execute): 17:46:30.186295 => 17:46:31.258113
+[0m17:46:31.266718 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (execute): 17:46:30.125349 => 17:46:31.264836
+[0m17:46:31.279548 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (execute): 17:46:30.100920 => 17:46:31.279219
+[0m17:46:31.281098 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: Close
+[0m17:46:31.283239 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: Close
+[0m17:46:31.285702 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: Close
+[0m17:46:31.306130 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969c082ad0>]}
+[0m17:46:31.320032 [info ] [Thread-4 (]: 3 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_drug ................. [[32mSUCCESS 1[0m in 1.29s]
+[0m17:46:31.333313 [debug] [Thread-4 (]: Finished running node model.openfda_dbt.dim_drug
+[0m17:46:31.351265 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969c08b0a0>]}
+[0m17:46:31.353167 [info ] [Thread-1 (]: 5 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_reaction ............. [[32mSUCCESS 1[0m in 1.33s]
+[0m17:46:31.359064 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.dim_reaction
+[0m17:46:31.366150 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969d1b2aa0>]}
+[0m17:46:31.368167 [info ] [Thread-2 (]: 4 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_patient .............. [[32mSUCCESS 1[0m in 1.35s]
+[0m17:46:31.372946 [debug] [Thread-2 (]: Finished running node model.openfda_dbt.dim_patient
+[0m17:46:31.379824 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969c08b670>]}
+[0m17:46:31.382196 [info ] [Thread-3 (]: 2 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_date ................. [[32mSUCCESS 1[0m in 1.37s]
+[0m17:46:31.385088 [debug] [Thread-3 (]: Finished running node model.openfda_dbt.dim_date
+[0m17:46:31.388034 [debug] [Thread-4 (]: Began running node model.openfda_dbt.fact_adverse_events
+[0m17:46:31.389929 [info ] [Thread-4 (]: 6 of 6 START sql table model ANALYTICS_ANALYTICS.fact_adverse_events ........... [RUN]
+[0m17:46:31.392732 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.dim_drug, now model.openfda_dbt.fact_adverse_events)
+[0m17:46:31.394641 [debug] [Thread-4 (]: Began compiling node model.openfda_dbt.fact_adverse_events
+[0m17:46:31.403735 [debug] [Thread-4 (]: Writing injected SQL for node "model.openfda_dbt.fact_adverse_events"
+[0m17:46:31.415775 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.fact_adverse_events (compile): 17:46:31.396068 => 17:46:31.415124
+[0m17:46:31.417448 [debug] [Thread-4 (]: Began executing node model.openfda_dbt.fact_adverse_events
+[0m17:46:31.424529 [debug] [Thread-4 (]: Writing runtime sql for node "model.openfda_dbt.fact_adverse_events"
+[0m17:46:31.436125 [debug] [Thread-4 (]: Using snowflake connection "model.openfda_dbt.fact_adverse_events"
+[0m17:46:31.438292 [debug] [Thread-4 (]: On model.openfda_dbt.fact_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.fact_adverse_events"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.fact_adverse_events
+         as
+        (-- models/marts/fact_adverse_events.sql
+-- Table de faits centrale : signalements d'effets indésirables
+
+WITH events AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+),
+
+dim_drug AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+),
+
+dim_patient AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+),
+
+dim_reaction AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+),
+
+dim_date AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+)
+
+SELECT
+    -- Clé primaire
+    e.report_id,
+
+    -- Clés étrangères (jointures sur les dimensions)
+    d.drug_id,
+    p.patient_profile_id,
+    r.reaction_id,
+    dt.date_id,
+
+    -- Métriques
+    e.patient_age,
+    e.reaction_count,
+    e.report_country,
+
+    -- Indicateurs de gravité
+    e.is_serious,
+    e.caused_death,
+    e.caused_hospitalization,
+
+    -- Date de chargement
+    CURRENT_TIMESTAMP()                     AS loaded_at
+
+FROM events e
+
+LEFT JOIN dim_drug d
+    ON e.drug_name = d.drug_name
+
+LEFT JOIN dim_patient p
+    ON e.patient_sex = p.patient_sex
+    AND e.age_group  = p.age_group
+
+LEFT JOIN dim_reaction r
+    ON e.reaction_name = r.reaction_name
+
+LEFT JOIN dim_date dt
+    ON e.event_date = dt.event_date
+        );
+[0m17:46:31.440141 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:46:33.478627 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 2.0 seconds
+[0m17:46:33.512530 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.fact_adverse_events (execute): 17:46:31.418680 => 17:46:33.511789
+[0m17:46:33.517976 [debug] [Thread-4 (]: On model.openfda_dbt.fact_adverse_events: Close
+[0m17:46:33.594387 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b5863b9f-3202-44b4-8891-4212f6d4091b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969d1862c0>]}
+[0m17:46:33.597977 [info ] [Thread-4 (]: 6 of 6 OK created sql table model ANALYTICS_ANALYTICS.fact_adverse_events ...... [[32mSUCCESS 1[0m in 2.20s]
+[0m17:46:33.609301 [debug] [Thread-4 (]: Finished running node model.openfda_dbt.fact_adverse_events
+[0m17:46:33.623010 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:46:33.625379 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_patient' was properly closed.
+[0m17:46:33.627531 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_reaction' was properly closed.
+[0m17:46:33.637952 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_date' was properly closed.
+[0m17:46:33.649119 [debug] [MainThread]: Connection 'model.openfda_dbt.fact_adverse_events' was properly closed.
+[0m17:46:33.659651 [info ] [MainThread]: 
+[0m17:46:33.666249 [info ] [MainThread]: Finished running 1 view model, 5 table models in 0 hours 0 minutes and 8.54 seconds (8.54s).
+[0m17:46:33.681461 [debug] [MainThread]: Command end result
+[0m17:46:33.947624 [info ] [MainThread]: 
+[0m17:46:33.973069 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:46:34.005416 [info ] [MainThread]: 
+[0m17:46:34.008654 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 TOTAL=6
+[0m17:46:34.013202 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 12.18198, "process_user_time": 10.584545, "process_kernel_time": 2.522937, "process_mem_max_rss": "147628", "process_in_blocks": "1296", "process_out_blocks": "5672"}
+[0m17:46:34.033730 [debug] [MainThread]: Command `dbt run` succeeded at 17:46:34.033295 after 12.20 seconds
+[0m17:46:34.045418 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b96a5fbfb50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b969e7d72b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b96a3c950c0>]}
+[0m17:46:34.067496 [debug] [MainThread]: Flushing usage events
+[0m07:59:10.810226 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b188cbc10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b165de050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b165ddf60>]}
+
+
+============================== 07:59:10.823128 | 9573ee63-b831-406f-af98-c81d67cccfe5 ==============================
+[0m07:59:10.823128 [info ] [MainThread]: Running with dbt=1.7.0
+[0m07:59:10.828124 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': '/root/.dbt', 'log_path': '/usr/app/dbt/logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt run --project-dir /usr/app/dbt --profiles-dir /root/.dbt', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m07:59:12.040503 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b16630670>]}
+[0m07:59:12.194425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b11416980>]}
+[0m07:59:12.197518 [info ] [MainThread]: Registered adapter: snowflake=1.7.0
+[0m07:59:12.261262 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m07:59:15.387717 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m07:59:15.388854 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m07:59:15.396873 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b11078dc0>]}
+[0m07:59:15.615549 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b11044220>]}
+[0m07:59:15.618416 [info ] [MainThread]: Found 6 models, 1 source, 0 exposures, 0 metrics, 544 macros, 0 groups, 0 semantic models
+[0m07:59:15.622072 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b11044130>]}
+[0m07:59:15.628431 [info ] [MainThread]: 
+[0m07:59:15.636968 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m07:59:15.641769 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m07:59:15.644536 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_OPENFDA_DW'
+[0m07:59:15.683257 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m07:59:15.684666 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW"
+[0m07:59:15.685983 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m07:59:15.687500 [debug] [ThreadPool]: On list_OPENFDA_DW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW"} */
+show terse schemas in database OPENFDA_DW
+    limit 10000
+[0m07:59:15.689481 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m07:59:15.691438 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m07:59:19.645185 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 4.0 seconds
+[0m07:59:19.646835 [debug] [ThreadPool]: SQL status: SUCCESS 6 in 4.0 seconds
+[0m07:59:19.649042 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m07:59:19.651493 [debug] [ThreadPool]: On list_OPENFDA_DW: Close
+[0m07:59:19.755244 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now list_OPENFDA_DW_ANALYTICS_RAW)
+[0m07:59:19.768821 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_OPENFDA_DW, now list_OPENFDA_DW_ANALYTICS_ANALYTICS)
+[0m07:59:19.803980 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_RAW"
+[0m07:59:19.806562 [debug] [ThreadPool]: Using snowflake connection "list_OPENFDA_DW_ANALYTICS_ANALYTICS"
+[0m07:59:19.807916 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_RAW"} */
+show terse objects in OPENFDA_DW.ANALYTICS_RAW limit 10000
+[0m07:59:19.809706 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "connection_name": "list_OPENFDA_DW_ANALYTICS_ANALYTICS"} */
+show terse objects in OPENFDA_DW.ANALYTICS_ANALYTICS limit 10000
+[0m07:59:19.811048 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m07:59:19.812703 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m07:59:20.113782 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 0.0 seconds
+[0m07:59:20.119960 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m07:59:20.126413 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_ANALYTICS: Close
+[0m07:59:20.136455 [debug] [ThreadPool]: On list_OPENFDA_DW_ANALYTICS_RAW: Close
+[0m07:59:20.243004 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b110ab340>]}
+[0m07:59:20.246534 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m07:59:20.249325 [info ] [MainThread]: 
+[0m07:59:20.272251 [debug] [Thread-1 (]: Began running node model.openfda_dbt.stg_adverse_events
+[0m07:59:20.275824 [info ] [Thread-1 (]: 1 of 6 START sql view model ANALYTICS_RAW.stg_adverse_events ................... [RUN]
+[0m07:59:20.279917 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_ANALYTICS, now model.openfda_dbt.stg_adverse_events)
+[0m07:59:20.281996 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.stg_adverse_events
+[0m07:59:20.323226 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.stg_adverse_events"
+[0m07:59:20.347598 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (compile): 07:59:20.283782 => 07:59:20.347038
+[0m07:59:20.349447 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.stg_adverse_events
+[0m07:59:20.398622 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.stg_adverse_events"
+[0m07:59:20.434311 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.stg_adverse_events"
+[0m07:59:20.439253 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.stg_adverse_events"} */
+create or replace   view OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+  
+   as (
+    -- models/staging/stg_adverse_events.sql
+-- Vue de staging : nettoyage final et sélection des colonnes utiles
+
+WITH source AS (
+    SELECT * FROM OPENFDA_DW.RAW.adverse_events_raw
+),
+
+staged AS (
+    SELECT
+        -- Identifiants
+        report_id,
+        receive_date_formatted          AS event_date,
+        receive_year                    AS event_year,
+        receive_month                   AS event_month,
+        report_country,
+
+        -- Patient
+        patient_age,
+        patient_sex_label               AS patient_sex,
+        age_group,
+
+        -- Médicament
+        drug_name_clean                 AS drug_name,
+        drug_indication,
+        drug_route_label                AS drug_route,
+
+        -- Réaction
+        reaction_primary_clean          AS reaction_name,
+        reaction_outcome_label          AS reaction_outcome,
+        reaction_count,
+
+        -- Gravité
+        is_serious,
+        caused_death,
+        caused_hospitalization
+
+    FROM source
+    WHERE report_id IS NOT NULL
+)
+
+SELECT * FROM staged
+  );
+[0m07:59:20.442470 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m07:59:21.140724 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m07:59:21.219214 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.stg_adverse_events (execute): 07:59:20.351138 => 07:59:21.218518
+[0m07:59:21.221118 [debug] [Thread-1 (]: On model.openfda_dbt.stg_adverse_events: Close
+[0m07:59:21.268151 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b102d2b30>]}
+[0m07:59:21.271395 [info ] [Thread-1 (]: 1 of 6 OK created sql view model ANALYTICS_RAW.stg_adverse_events .............. [[32mSUCCESS 1[0m in 0.99s]
+[0m07:59:21.276268 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.stg_adverse_events
+[0m07:59:21.280327 [debug] [Thread-3 (]: Began running node model.openfda_dbt.dim_date
+[0m07:59:21.281712 [debug] [Thread-4 (]: Began running node model.openfda_dbt.dim_drug
+[0m07:59:21.283226 [debug] [Thread-2 (]: Began running node model.openfda_dbt.dim_patient
+[0m07:59:21.284502 [debug] [Thread-1 (]: Began running node model.openfda_dbt.dim_reaction
+[0m07:59:21.287715 [info ] [Thread-3 (]: 2 of 6 START sql table model ANALYTICS_ANALYTICS.dim_date ...................... [RUN]
+[0m07:59:21.291147 [info ] [Thread-4 (]: 3 of 6 START sql table model ANALYTICS_ANALYTICS.dim_drug ...................... [RUN]
+[0m07:59:21.295207 [info ] [Thread-2 (]: 4 of 6 START sql table model ANALYTICS_ANALYTICS.dim_patient ................... [RUN]
+[0m07:59:21.301479 [info ] [Thread-1 (]: 5 of 6 START sql table model ANALYTICS_ANALYTICS.dim_reaction .................. [RUN]
+[0m07:59:21.306178 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_date'
+[0m07:59:21.308830 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.openfda_dbt.dim_drug'
+[0m07:59:21.310745 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_OPENFDA_DW_ANALYTICS_RAW, now model.openfda_dbt.dim_patient)
+[0m07:59:21.312531 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.stg_adverse_events, now model.openfda_dbt.dim_reaction)
+[0m07:59:21.314438 [debug] [Thread-3 (]: Began compiling node model.openfda_dbt.dim_date
+[0m07:59:21.315792 [debug] [Thread-4 (]: Began compiling node model.openfda_dbt.dim_drug
+[0m07:59:21.316973 [debug] [Thread-2 (]: Began compiling node model.openfda_dbt.dim_patient
+[0m07:59:21.318086 [debug] [Thread-1 (]: Began compiling node model.openfda_dbt.dim_reaction
+[0m07:59:21.338906 [debug] [Thread-3 (]: Writing injected SQL for node "model.openfda_dbt.dim_date"
+[0m07:59:21.347368 [debug] [Thread-4 (]: Writing injected SQL for node "model.openfda_dbt.dim_drug"
+[0m07:59:21.356669 [debug] [Thread-2 (]: Writing injected SQL for node "model.openfda_dbt.dim_patient"
+[0m07:59:21.365497 [debug] [Thread-1 (]: Writing injected SQL for node "model.openfda_dbt.dim_reaction"
+[0m07:59:21.392725 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (compile): 07:59:21.319198 => 07:59:21.391984
+[0m07:59:21.395634 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (compile): 07:59:21.357818 => 07:59:21.394965
+[0m07:59:21.396683 [debug] [Thread-3 (]: Began executing node model.openfda_dbt.dim_date
+[0m07:59:21.398722 [debug] [Thread-1 (]: Began executing node model.openfda_dbt.dim_reaction
+[0m07:59:21.403273 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (compile): 07:59:21.339345 => 07:59:21.402239
+[0m07:59:21.455289 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (compile): 07:59:21.348618 => 07:59:21.454679
+[0m07:59:21.499109 [debug] [Thread-3 (]: Writing runtime sql for node "model.openfda_dbt.dim_date"
+[0m07:59:21.506133 [debug] [Thread-4 (]: Began executing node model.openfda_dbt.dim_drug
+[0m07:59:21.507121 [debug] [Thread-1 (]: Writing runtime sql for node "model.openfda_dbt.dim_reaction"
+[0m07:59:21.508429 [debug] [Thread-2 (]: Began executing node model.openfda_dbt.dim_patient
+[0m07:59:21.516895 [debug] [Thread-4 (]: Writing runtime sql for node "model.openfda_dbt.dim_drug"
+[0m07:59:21.524378 [debug] [Thread-2 (]: Writing runtime sql for node "model.openfda_dbt.dim_patient"
+[0m07:59:21.545308 [debug] [Thread-3 (]: Using snowflake connection "model.openfda_dbt.dim_date"
+[0m07:59:21.547884 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_date"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+         as
+        (-- models/marts/dim_date.sql
+-- Table de dimension : dates des signalements
+
+WITH dates AS (
+    SELECT DISTINCT
+        event_date,
+        event_year,
+        event_month
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE event_date IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(event_date as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS date_id,
+    event_date,
+    event_year::INT                             AS year,
+    event_month::INT                            AS month,
+    MONTHNAME(event_date)                       AS month_name,
+    QUARTER(event_date)                         AS quarter,
+    DAYOFWEEK(event_date)                       AS day_of_week,
+    DAYNAME(event_date)                         AS day_name
+FROM dates
+        );
+[0m07:59:21.550542 [debug] [Thread-1 (]: Using snowflake connection "model.openfda_dbt.dim_reaction"
+[0m07:59:21.553592 [debug] [Thread-4 (]: Using snowflake connection "model.openfda_dbt.dim_drug"
+[0m07:59:21.562806 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m07:59:21.566297 [debug] [Thread-2 (]: Using snowflake connection "model.openfda_dbt.dim_patient"
+[0m07:59:21.567357 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_reaction"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+         as
+        (-- models/marts/dim_reaction.sql
+-- Table de dimension : types de réactions indésirables
+
+WITH reactions AS (
+    SELECT DISTINCT
+        reaction_name,
+        reaction_outcome
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE reaction_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(reaction_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS reaction_id,
+    reaction_name,
+    COALESCE(reaction_outcome, 'Unknown') AS reaction_outcome
+FROM reactions
+        );
+[0m07:59:21.569778 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_drug"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+         as
+        (-- models/marts/dim_drug.sql
+-- Table de dimension : médicaments
+
+WITH drugs AS (
+    SELECT DISTINCT
+        drug_name,
+        drug_indication,
+        CAST(drug_route AS VARCHAR) AS drug_route
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+    WHERE drug_name IS NOT NULL
+)
+
+SELECT
+    md5(cast(coalesce(cast(drug_name as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS drug_id,
+    drug_name,
+    COALESCE(drug_indication, 'Unknown')    AS drug_indication,
+    COALESCE(drug_route, 'Unknown')         AS drug_route
+FROM drugs
+        );
+[0m07:59:21.576108 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.dim_patient"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+         as
+        (-- models/marts/dim_patient.sql
+-- Table de dimension : profils patients
+
+WITH patients AS (
+    SELECT DISTINCT
+        patient_sex,
+        age_group
+    FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+)
+
+SELECT
+    md5(cast(coalesce(cast(patient_sex as TEXT), '_dbt_utils_surrogate_key_null_') || '-' || coalesce(cast(age_group as TEXT), '_dbt_utils_surrogate_key_null_') as TEXT)) AS patient_profile_id,
+    COALESCE(patient_sex, 'Unknown')    AS patient_sex,
+    COALESCE(age_group,   'Unknown')    AS age_group
+FROM patients
+        );
+[0m07:59:21.582408 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m07:59:21.580445 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m07:59:21.578502 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m07:59:22.390102 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m07:59:22.398552 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.dim_date (execute): 07:59:21.416691 => 07:59:22.398120
+[0m07:59:22.400496 [debug] [Thread-3 (]: On model.openfda_dbt.dim_date: Close
+[0m07:59:22.433250 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m07:59:22.444056 [debug] [Thread-4 (]: Timing info for model.openfda_dbt.dim_drug (execute): 07:59:21.510194 => 07:59:22.442543
+[0m07:59:22.447101 [debug] [Thread-4 (]: On model.openfda_dbt.dim_drug: Close
+[0m07:59:22.482129 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b1029d1e0>]}
+[0m07:59:22.484949 [info ] [Thread-3 (]: 2 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_date ................. [[32mSUCCESS 1[0m in 1.18s]
+[0m07:59:22.489025 [debug] [Thread-3 (]: Finished running node model.openfda_dbt.dim_date
+[0m07:59:22.517354 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b1029c4f0>]}
+[0m07:59:22.529761 [info ] [Thread-4 (]: 3 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_drug ................. [[32mSUCCESS 1[0m in 1.21s]
+[0m07:59:22.535979 [debug] [Thread-4 (]: Finished running node model.openfda_dbt.dim_drug
+[0m07:59:22.545924 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.0 seconds
+[0m07:59:22.552238 [debug] [Thread-2 (]: Timing info for model.openfda_dbt.dim_patient (execute): 07:59:21.519017 => 07:59:22.551488
+[0m07:59:22.556039 [debug] [Thread-2 (]: On model.openfda_dbt.dim_patient: Close
+[0m07:59:22.609030 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b1029d180>]}
+[0m07:59:22.611762 [info ] [Thread-2 (]: 4 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_patient .............. [[32mSUCCESS 1[0m in 1.30s]
+[0m07:59:22.618223 [debug] [Thread-2 (]: Finished running node model.openfda_dbt.dim_patient
+[0m07:59:23.225253 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 2.0 seconds
+[0m07:59:23.252112 [debug] [Thread-1 (]: Timing info for model.openfda_dbt.dim_reaction (execute): 07:59:21.455887 => 07:59:23.251500
+[0m07:59:23.277439 [debug] [Thread-1 (]: On model.openfda_dbt.dim_reaction: Close
+[0m07:59:23.513719 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b10374df0>]}
+[0m07:59:23.518885 [info ] [Thread-1 (]: 5 of 6 OK created sql table model ANALYTICS_ANALYTICS.dim_reaction ............. [[32mSUCCESS 1[0m in 2.20s]
+[0m07:59:23.525072 [debug] [Thread-1 (]: Finished running node model.openfda_dbt.dim_reaction
+[0m07:59:23.528305 [debug] [Thread-3 (]: Began running node model.openfda_dbt.fact_adverse_events
+[0m07:59:23.530628 [info ] [Thread-3 (]: 6 of 6 START sql table model ANALYTICS_ANALYTICS.fact_adverse_events ........... [RUN]
+[0m07:59:23.535190 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.openfda_dbt.dim_date, now model.openfda_dbt.fact_adverse_events)
+[0m07:59:23.537769 [debug] [Thread-3 (]: Began compiling node model.openfda_dbt.fact_adverse_events
+[0m07:59:23.553025 [debug] [Thread-3 (]: Writing injected SQL for node "model.openfda_dbt.fact_adverse_events"
+[0m07:59:23.589410 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.fact_adverse_events (compile): 07:59:23.539658 => 07:59:23.588526
+[0m07:59:23.591905 [debug] [Thread-3 (]: Began executing node model.openfda_dbt.fact_adverse_events
+[0m07:59:23.609177 [debug] [Thread-3 (]: Writing runtime sql for node "model.openfda_dbt.fact_adverse_events"
+[0m07:59:23.672167 [debug] [Thread-3 (]: Using snowflake connection "model.openfda_dbt.fact_adverse_events"
+[0m07:59:23.679352 [debug] [Thread-3 (]: On model.openfda_dbt.fact_adverse_events: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "openfda_dbt", "target_name": "dev", "node_id": "model.openfda_dbt.fact_adverse_events"} */
+create or replace transient table OPENFDA_DW.ANALYTICS_ANALYTICS.fact_adverse_events
+         as
+        (-- models/marts/fact_adverse_events.sql
+-- Table de faits centrale : signalements d'effets indésirables
+
+WITH events AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_RAW.stg_adverse_events
+),
+
+dim_drug AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_drug
+),
+
+dim_patient AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_patient
+),
+
+dim_reaction AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_reaction
+),
+
+dim_date AS (
+    SELECT * FROM OPENFDA_DW.ANALYTICS_ANALYTICS.dim_date
+)
+
+SELECT
+    -- Clé primaire
+    e.report_id,
+
+    -- Clés étrangères (jointures sur les dimensions)
+    d.drug_id,
+    p.patient_profile_id,
+    r.reaction_id,
+    dt.date_id,
+
+    -- Métriques
+    e.patient_age,
+    e.reaction_count,
+    e.report_country,
+
+    -- Indicateurs de gravité
+    e.is_serious,
+    e.caused_death,
+    e.caused_hospitalization,
+
+    -- Date de chargement
+    CURRENT_TIMESTAMP()                     AS loaded_at
+
+FROM events e
+
+LEFT JOIN dim_drug d
+    ON e.drug_name = d.drug_name
+
+LEFT JOIN dim_patient p
+    ON e.patient_sex = p.patient_sex
+    AND e.age_group  = p.age_group
+
+LEFT JOIN dim_reaction r
+    ON e.reaction_name = r.reaction_name
+
+LEFT JOIN dim_date dt
+    ON e.event_date = dt.event_date
+        );
+[0m07:59:23.683023 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m07:59:25.854663 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 2.0 seconds
+[0m07:59:25.872611 [debug] [Thread-3 (]: Timing info for model.openfda_dbt.fact_adverse_events (execute): 07:59:23.595166 => 07:59:25.871998
+[0m07:59:25.879020 [debug] [Thread-3 (]: On model.openfda_dbt.fact_adverse_events: Close
+[0m07:59:25.950930 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9573ee63-b831-406f-af98-c81d67cccfe5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b10346500>]}
+[0m07:59:25.958957 [info ] [Thread-3 (]: 6 of 6 OK created sql table model ANALYTICS_ANALYTICS.fact_adverse_events ...... [[32mSUCCESS 1[0m in 2.42s]
+[0m07:59:25.967515 [debug] [Thread-3 (]: Finished running node model.openfda_dbt.fact_adverse_events
+[0m07:59:25.982984 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m07:59:25.990752 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_reaction' was properly closed.
+[0m07:59:25.999188 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_patient' was properly closed.
+[0m07:59:26.001305 [debug] [MainThread]: Connection 'model.openfda_dbt.fact_adverse_events' was properly closed.
+[0m07:59:26.003111 [debug] [MainThread]: Connection 'model.openfda_dbt.dim_drug' was properly closed.
+[0m07:59:26.020272 [info ] [MainThread]: 
+[0m07:59:26.035785 [info ] [MainThread]: Finished running 1 view model, 5 table models in 0 hours 0 minutes and 10.38 seconds (10.38s).
+[0m07:59:26.066872 [debug] [MainThread]: Command end result
+[0m07:59:26.369521 [info ] [MainThread]: 
+[0m07:59:26.373270 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m07:59:26.376751 [info ] [MainThread]: 
+[0m07:59:26.378878 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 TOTAL=6
+[0m07:59:26.398935 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 15.835202, "process_user_time": 13.699261, "process_kernel_time": 3.66983, "process_mem_max_rss": "147748", "process_in_blocks": "18000", "process_out_blocks": "5624"}
+[0m07:59:26.401920 [debug] [MainThread]: Command `dbt run` succeeded at 07:59:26.401576 after 15.84 seconds
+[0m07:59:26.410189 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b188cbc10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b10353760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x767b11416980>]}
+[0m07:59:26.417765 [debug] [MainThread]: Flushing usage events

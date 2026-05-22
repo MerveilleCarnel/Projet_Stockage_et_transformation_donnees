@@ -1,0 +1,25 @@
+[2026-05-18T15:14:18.375+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: openfda_pipeline.traitement_spark manual__2026-05-18T15:10:35.769792+00:00 [queued]>
+[2026-05-18T15:14:18.388+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: openfda_pipeline.traitement_spark manual__2026-05-18T15:10:35.769792+00:00 [queued]>
+[2026-05-18T15:14:18.390+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-05-18T15:14:18.406+0000] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): traitement_spark> on 2026-05-18 15:10:35.769792+00:00
+[2026-05-18T15:14:18.414+0000] {standard_task_runner.py:60} INFO - Started process 700 to run task
+[2026-05-18T15:14:18.418+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'openfda_pipeline', 'traitement_spark', 'manual__2026-05-18T15:10:35.769792+00:00', '--job-id', '14', '--raw', '--subdir', 'DAGS_FOLDER/openfda_pipeline.py', '--cfg-path', '/tmp/tmpo3c_8t42']
+[2026-05-18T15:14:18.421+0000] {standard_task_runner.py:88} INFO - Job 14: Subtask traitement_spark
+[2026-05-18T15:14:18.515+0000] {task_command.py:423} INFO - Running <TaskInstance: openfda_pipeline.traitement_spark manual__2026-05-18T15:10:35.769792+00:00 [running]> on host fd8d95b62caf
+[2026-05-18T15:14:18.729+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='openfda_pipeline' AIRFLOW_CTX_TASK_ID='traitement_spark' AIRFLOW_CTX_EXECUTION_DATE='2026-05-18T15:10:35.769792+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-18T15:10:35.769792+00:00'
+[2026-05-18T15:14:18.733+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-05-18T15:14:18.736+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', '\n            docker exec spark-master             /opt/spark/bin/spark-submit             --packages "org.apache.hadoop:hadoop-aws:3.3.4,com.amazonaws:aws-java-sdk-bundle:1.12.262"             --conf "spark.hadoop.fs.s3a.endpoint=http://minio:9000"             --conf "spark.hadoop.fs.s3a.access.key=minioadmin"             --conf "spark.hadoop.fs.s3a.secret.key=minioadmin"             --conf "spark.hadoop.fs.s3a.path.style.access=true"             --conf "spark.hadoop.fs.s3a.impl=org.apache.hadoop.fs.s3a.S3AFileSystem"             --conf "spark.hadoop.fs.s3a.connection.ssl.enabled=false"             /opt/spark-apps/spark_transform.py\n        ']
+[2026-05-18T15:14:18.777+0000] {subprocess.py:86} INFO - Output:
+[2026-05-18T15:14:18.953+0000] {subprocess.py:93} INFO - Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
+[2026-05-18T15:14:18.962+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-05-18T15:14:19.016+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/bash.py", line 212, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-05-18T15:14:19.023+0000] {taskinstance.py:1138} INFO - Marking task as UP_FOR_RETRY. dag_id=openfda_pipeline, task_id=traitement_spark, execution_date=20260518T151035, start_date=20260518T151418, end_date=20260518T151419
+[2026-05-18T15:14:19.091+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 14 for task traitement_spark (Bash command failed. The command returned a non-zero exit code 1.; 700)
+[2026-05-18T15:14:19.176+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-05-18T15:14:19.294+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

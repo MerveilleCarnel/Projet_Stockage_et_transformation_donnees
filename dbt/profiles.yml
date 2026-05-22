@@ -1,0 +1,14 @@
+openfda_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: xofejcy-wd50536
+      user: Merveille
+      password: HEYuSAMz6xyT853
+      role: ACCOUNTADMIN
+      database: OPENFDA_DW
+      warehouse: COMPUTE_WH
+      schema: ANALYTICS
+      threads: 4
+      client_session_keep_alive: False

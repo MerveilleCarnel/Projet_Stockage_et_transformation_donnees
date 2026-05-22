@@ -1,0 +1,29 @@
+[2026-05-19T20:09:58.167+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: openfda_pipeline.transformations_dbt manual__2026-05-19T19:19:02.495857+00:00 [queued]>
+[2026-05-19T20:09:58.179+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: openfda_pipeline.transformations_dbt manual__2026-05-19T19:19:02.495857+00:00 [queued]>
+[2026-05-19T20:09:58.180+0000] {taskinstance.py:2170} INFO - Starting attempt 3 of 4
+[2026-05-19T20:09:58.198+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): transformations_dbt> on 2026-05-19 19:19:02.495857+00:00
+[2026-05-19T20:09:58.206+0000] {standard_task_runner.py:60} INFO - Started process 528 to run task
+[2026-05-19T20:09:58.211+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'openfda_pipeline', 'transformations_dbt', 'manual__2026-05-19T19:19:02.495857+00:00', '--job-id', '41', '--raw', '--subdir', 'DAGS_FOLDER/openfda_pipeline.py', '--cfg-path', '/tmp/tmp6_wqrily']
+[2026-05-19T20:09:58.213+0000] {standard_task_runner.py:88} INFO - Job 41: Subtask transformations_dbt
+[2026-05-19T20:09:58.317+0000] {task_command.py:423} INFO - Running <TaskInstance: openfda_pipeline.transformations_dbt manual__2026-05-19T19:19:02.495857+00:00 [running]> on host ec373d8a7490
+[2026-05-19T20:09:58.471+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='openfda_pipeline' AIRFLOW_CTX_TASK_ID='transformations_dbt' AIRFLOW_CTX_EXECUTION_DATE='2026-05-19T19:19:02.495857+00:00' AIRFLOW_CTX_TRY_NUMBER='3' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-19T19:19:02.495857+00:00'
+[2026-05-19T20:10:03.635+0000] {logging_mixin.py:188} INFO - 20:10:03  Running with dbt=1.7.0
+[2026-05-19T20:10:03.638+0000] {logging_mixin.py:188} INFO - 20:10:03  Encountered an error:
+[2026-05-19T20:10:03.639+0000] {logging_mixin.py:188} INFO - Runtime Error
+[2026-05-19T20:10:03.639+0000] {logging_mixin.py:188} INFO -   No dbt_project.yml found at expected path /usr/app/dbt/dbt_project.yml
+[2026-05-19T20:10:03.640+0000] {logging_mixin.py:188} INFO -   Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+[2026-05-19T20:10:04.942+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/openfda_pipeline.py", line 231, in run_dbt
+    raise Exception(f"❌ DBT run a échoué avec le code : {process.returncode}")
+Exception: ❌ DBT run a échoué avec le code : 2
+[2026-05-19T20:10:05.001+0000] {taskinstance.py:1138} INFO - Marking task as UP_FOR_RETRY. dag_id=openfda_pipeline, task_id=transformations_dbt, execution_date=20260519T191902, start_date=20260519T200958, end_date=20260519T201004
+[2026-05-19T20:10:05.058+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 41 for task transformations_dbt (❌ DBT run a échoué avec le code : 2; 528)
+[2026-05-19T20:10:05.127+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-05-19T20:10:05.199+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

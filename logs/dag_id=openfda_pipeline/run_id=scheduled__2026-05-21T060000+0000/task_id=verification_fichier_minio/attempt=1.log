@@ -1,0 +1,15 @@
+[2026-05-22T07:56:46.336+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: openfda_pipeline.verification_fichier_minio scheduled__2026-05-21T06:00:00+00:00 [queued]>
+[2026-05-22T07:56:46.356+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: openfda_pipeline.verification_fichier_minio scheduled__2026-05-21T06:00:00+00:00 [queued]>
+[2026-05-22T07:56:46.357+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-05-22T07:56:46.431+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): verification_fichier_minio> on 2026-05-21 06:00:00+00:00
+[2026-05-22T07:56:46.450+0000] {standard_task_runner.py:60} INFO - Started process 17586 to run task
+[2026-05-22T07:56:46.466+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'openfda_pipeline', 'verification_fichier_minio', 'scheduled__2026-05-21T06:00:00+00:00', '--job-id', '65', '--raw', '--subdir', 'DAGS_FOLDER/openfda_pipeline.py', '--cfg-path', '/tmp/tmp6yv0lt11']
+[2026-05-22T07:56:46.471+0000] {standard_task_runner.py:88} INFO - Job 65: Subtask verification_fichier_minio
+[2026-05-22T07:56:46.700+0000] {task_command.py:423} INFO - Running <TaskInstance: openfda_pipeline.verification_fichier_minio scheduled__2026-05-21T06:00:00+00:00 [running]> on host ec373d8a7490
+[2026-05-22T07:56:47.081+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='openfda_pipeline' AIRFLOW_CTX_TASK_ID='verification_fichier_minio' AIRFLOW_CTX_EXECUTION_DATE='2026-05-21T06:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-05-21T06:00:00+00:00'
+[2026-05-22T07:56:48.022+0000] {logging_mixin.py:188} INFO - ✅ Fichier vérifié dans MinIO : raw/year=2026/month=05/day=22/adverse_events_20260522.parquet
+[2026-05-22T07:56:48.023+0000] {logging_mixin.py:188} INFO -    5000 enregistrements ingérés
+[2026-05-22T07:56:48.024+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-05-22T07:56:48.048+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=openfda_pipeline, task_id=verification_fichier_minio, execution_date=20260521T060000, start_date=20260522T075646, end_date=20260522T075648
+[2026-05-22T07:56:48.130+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-05-22T07:56:48.195+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

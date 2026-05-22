@@ -1,0 +1,46 @@
+version: 2
+
+sources:
+  - name: raw
+    database: OPENFDA_DW
+    schema: RAW
+    tables:
+      - name: adverse_events_raw
+        description: "Données brutes des effets indésirables chargées depuis MinIO"
+        columns:
+          - name: report_id
+            description: "Identifiant unique du signalement"
+          - name: receive_date
+            description: "Date de réception du signalement (YYYYMMDD)"
+          - name: serious
+            description: "Gravité du cas (1=Oui, 2=Non)"
+          - name: drug_name_clean
+            description: "Nom du médicament normalisé"
+          - name: reaction_primary_clean
+            description: "Réaction principale normalisée"
+          - name: patient_age
+            description: "Âge du patient"
+          - name: patient_sex_label
+            description: "Sexe du patient (Male/Female/Unknown)"
+          - name: age_group
+            description: "Tranche d'âge"
+          - name: is_serious
+            description: "Cas grave (boolean)"
+          - name: caused_death
+            description: "A causé un décès (boolean)"
+          - name: caused_hospitalization
+            description: "A causé une hospitalisation (boolean)"
+          - name: reaction_outcome_label
+            description: "Issue de la réaction (Recovered, Fatal...)"
+          - name: drug_route_label
+            description: "Voie d'administration du médicament"
+          - name: drug_indication
+            description: "Indication thérapeutique"
+          - name: receive_year
+            description: "Année de réception"
+          - name: receive_month
+            description: "Mois de réception"
+          - name: receive_date_formatted
+            description: "Date formatée"
+          - name: report_country
+            description: "Pays du déclarant"

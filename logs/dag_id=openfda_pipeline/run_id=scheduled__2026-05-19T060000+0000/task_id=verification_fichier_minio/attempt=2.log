@@ -1,0 +1,24 @@
+[2026-05-20T08:33:11.952+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: openfda_pipeline.verification_fichier_minio scheduled__2026-05-19T06:00:00+00:00 [queued]>
+[2026-05-20T08:33:11.978+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: openfda_pipeline.verification_fichier_minio scheduled__2026-05-19T06:00:00+00:00 [queued]>
+[2026-05-20T08:33:11.980+0000] {taskinstance.py:2170} INFO - Starting attempt 2 of 2
+[2026-05-20T08:33:12.006+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): verification_fichier_minio> on 2026-05-19 06:00:00+00:00
+[2026-05-20T08:33:12.016+0000] {standard_task_runner.py:60} INFO - Started process 1766 to run task
+[2026-05-20T08:33:12.022+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'openfda_pipeline', 'verification_fichier_minio', 'scheduled__2026-05-19T06:00:00+00:00', '--job-id', '51', '--raw', '--subdir', 'DAGS_FOLDER/openfda_pipeline.py', '--cfg-path', '/tmp/tmpy6q9t_rx']
+[2026-05-20T08:33:12.025+0000] {standard_task_runner.py:88} INFO - Job 51: Subtask verification_fichier_minio
+[2026-05-20T08:33:12.143+0000] {task_command.py:423} INFO - Running <TaskInstance: openfda_pipeline.verification_fichier_minio scheduled__2026-05-19T06:00:00+00:00 [running]> on host ec373d8a7490
+[2026-05-20T08:33:12.299+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='openfda_pipeline' AIRFLOW_CTX_TASK_ID='verification_fichier_minio' AIRFLOW_CTX_EXECUTION_DATE='2026-05-19T06:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-05-19T06:00:00+00:00'
+[2026-05-20T08:33:12.426+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/openfda_pipeline.py", line 91, in check_minio_file
+    raise ValueError("Aucun fichier trouvé dans MinIO après l'ingestion !")
+ValueError: Aucun fichier trouvé dans MinIO après l'ingestion !
+[2026-05-20T08:33:12.461+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=openfda_pipeline, task_id=verification_fichier_minio, execution_date=20260519T060000, start_date=20260520T083311, end_date=20260520T083312
+[2026-05-20T08:33:12.490+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 51 for task verification_fichier_minio (Aucun fichier trouvé dans MinIO après l'ingestion !; 1766)
+[2026-05-20T08:33:12.564+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-05-20T08:33:12.642+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

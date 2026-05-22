@@ -1,0 +1,60 @@
+[2026-05-19T19:40:38.822+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: openfda_pipeline.chargement_snowflake manual__2026-05-19T19:19:02.495857+00:00 [queued]>
+[2026-05-19T19:40:38.866+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: openfda_pipeline.chargement_snowflake manual__2026-05-19T19:19:02.495857+00:00 [queued]>
+[2026-05-19T19:40:38.868+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-05-19T19:40:38.913+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): chargement_snowflake> on 2026-05-19 19:19:02.495857+00:00
+[2026-05-19T19:40:38.935+0000] {standard_task_runner.py:60} INFO - Started process 1406 to run task
+[2026-05-19T19:40:38.947+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'openfda_pipeline', 'chargement_snowflake', 'manual__2026-05-19T19:19:02.495857+00:00', '--job-id', '37', '--raw', '--subdir', 'DAGS_FOLDER/openfda_pipeline.py', '--cfg-path', '/tmp/tmpwvxnxdc_']
+[2026-05-19T19:40:38.956+0000] {standard_task_runner.py:88} INFO - Job 37: Subtask chargement_snowflake
+[2026-05-19T19:40:39.061+0000] {task_command.py:423} INFO - Running <TaskInstance: openfda_pipeline.chargement_snowflake manual__2026-05-19T19:19:02.495857+00:00 [running]> on host 6e27f1230409
+[2026-05-19T19:40:39.326+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='openfda_pipeline' AIRFLOW_CTX_TASK_ID='chargement_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2026-05-19T19:19:02.495857+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-19T19:19:02.495857+00:00'
+[2026-05-19T19:40:43.027+0000] {load_to_snowflake.py:109} INFO - ============================================================
+[2026-05-19T19:40:43.028+0000] {load_to_snowflake.py:110} INFO - DÉBUT CHARGEMENT MinIO → Snowflake
+[2026-05-19T19:40:43.029+0000] {load_to_snowflake.py:111} INFO - ============================================================
+[2026-05-19T19:40:43.180+0000] {load_to_snowflake.py:48} INFO - Lecture des fichiers Parquet depuis MinIO processed/...
+[2026-05-19T19:40:43.197+0000] {load_to_snowflake.py:58} INFO -   Lecture : processed/year=2026/month=05/part-00000-d2505a9b-6069-4308-84aa-2f0ec5a809b1-c000.snappy.parquet
+[2026-05-19T19:40:43.367+0000] {load_to_snowflake.py:58} INFO -   Lecture : processed/year=2026/month=05/part-00001-d2505a9b-6069-4308-84aa-2f0ec5a809b1-c000.snappy.parquet
+[2026-05-19T19:40:43.390+0000] {load_to_snowflake.py:58} INFO -   Lecture : processed/year=2026/month=05/part-00002-d2505a9b-6069-4308-84aa-2f0ec5a809b1-c000.snappy.parquet
+[2026-05-19T19:40:43.412+0000] {load_to_snowflake.py:64} INFO - Total : 5000 lignes chargées depuis MinIO
+[2026-05-19T19:40:43.418+0000] {load_to_snowflake.py:72} INFO - Connexion à Snowflake (xofejcy-wd50536)...
+[2026-05-19T19:40:43.419+0000] {connection.py:370} INFO - Snowflake Connector for Python Version: 3.6.0, Python Version: 3.8.18, Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.34
+[2026-05-19T19:40:43.420+0000] {connection.py:1171} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2026-05-19T19:40:46.283+0000] {cursor.py:1028} INFO - query: [USE DATABASE OPENFDA_DW]
+[2026-05-19T19:40:46.484+0000] {cursor.py:1041} INFO - query execution done
+[2026-05-19T19:40:46.489+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-05-19T19:40:46.496+0000] {cursor.py:1028} INFO - query: [USE SCHEMA RAW]
+[2026-05-19T19:40:46.578+0000] {cursor.py:1041} INFO - query execution done
+[2026-05-19T19:40:46.580+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-05-19T19:40:46.581+0000] {load_to_snowflake.py:90} INFO - Chargement de 5000 lignes dans OPENFDA_DW.RAW.ADVERSE_EVENTS_RAW...
+[2026-05-19T19:40:46.590+0000] {cursor.py:1028} INFO - query: [CREATE TEMP STAGE /* Python:snowflake.connector.pandas_tools.write_pandas() */ "...]
+[2026-05-19T19:40:46.692+0000] {cursor.py:1041} INFO - query execution done
+[2026-05-19T19:40:46.699+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-05-19T19:40:46.845+0000] {cursor.py:1028} INFO - query: [PUT /* Python:snowflake.connector.pandas_tools.write_pandas() */ 'file:///tmp/tm...]
+[2026-05-19T19:40:47.302+0000] {cursor.py:1041} INFO - query execution done
+[2026-05-19T19:40:48.675+0000] {cursor.py:1028} INFO - query: [CREATE TEMP FILE FORMAT "xnoquseqxh" /* Python:snowflake.connector.pandas_tools....]
+[2026-05-19T19:40:48.741+0000] {cursor.py:1041} INFO - query execution done
+[2026-05-19T19:40:48.743+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-05-19T19:40:48.744+0000] {cursor.py:1028} INFO - query: [SELECT COLUMN_NAME, TYPE FROM table(infer_schema(location=>'@"porowadqpq"', file...]
+[2026-05-19T19:40:49.536+0000] {cursor.py:1041} INFO - query execution done
+[2026-05-19T19:40:49.537+0000] {cursor.py:1205} INFO - Number of results in first chunk: 36
+[2026-05-19T19:40:49.543+0000] {cursor.py:1028} INFO - query: [CREATE  TABLE IF NOT EXISTS "qooffzxumu" ("REPORT_ID" TEXT, "RECEIVE_DATE" TEXT,...]
+[2026-05-19T19:40:49.849+0000] {cursor.py:1041} INFO - query execution done
+[2026-05-19T19:40:49.856+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-05-19T19:40:49.858+0000] {cursor.py:1028} INFO - query: [COPY INTO "qooffzxumu" /* Python:snowflake.connector.pandas_tools.write_pandas()...]
+[2026-05-19T19:40:51.078+0000] {cursor.py:1041} INFO - query execution done
+[2026-05-19T19:40:51.081+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-05-19T19:40:51.087+0000] {cursor.py:1028} INFO - query: [DROP TABLE IF EXISTS "ADVERSE_EVENTS_RAW" /* Python:snowflake.connector.pandas_t...]
+[2026-05-19T19:40:51.198+0000] {cursor.py:1041} INFO - query execution done
+[2026-05-19T19:40:51.214+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-05-19T19:40:51.220+0000] {cursor.py:1028} INFO - query: [ALTER TABLE "qooffzxumu" RENAME TO "ADVERSE_EVENTS_RAW" /* Python:snowflake.conn...]
+[2026-05-19T19:40:51.296+0000] {cursor.py:1041} INFO - query execution done
+[2026-05-19T19:40:51.298+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2026-05-19T19:40:51.299+0000] {load_to_snowflake.py:100} INFO - ✅ 5000 lignes chargées avec succès dans Snowflake !
+[2026-05-19T19:40:51.301+0000] {connection.py:718} INFO - closed
+[2026-05-19T19:40:51.326+0000] {connection.py:724} INFO - No async queries seem to be running, deleting session
+[2026-05-19T19:40:51.373+0000] {load_to_snowflake.py:117} INFO - ============================================================
+[2026-05-19T19:40:51.377+0000] {load_to_snowflake.py:118} INFO - CHARGEMENT TERMINÉ
+[2026-05-19T19:40:51.378+0000] {load_to_snowflake.py:119} INFO - ============================================================
+[2026-05-19T19:40:51.381+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-05-19T19:40:51.411+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=openfda_pipeline, task_id=chargement_snowflake, execution_date=20260519T191902, start_date=20260519T194038, end_date=20260519T194051
+[2026-05-19T19:40:51.500+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-05-19T19:40:51.596+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

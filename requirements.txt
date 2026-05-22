@@ -1,0 +1,26 @@
+# Airflow providers
+apache-airflow-providers-amazon>=8.0.0        # Pour S3/MinIO
+apache-airflow-providers-snowflake>=5.0.0     # Pour Snowflake
+apache-airflow-providers-apache-spark>=4.0.0  # Pour Spark
+
+# Ingestion API
+requests>=2.31.0
+
+# Data Lake / Parquet
+boto3>=1.34.0          # Client S3-compatible (MinIO)
+pyarrow>=14.0.0        # Format Parquet
+pandas>=2.1.0
+
+# Spark (pour les scripts locaux)
+pyspark>=3.5.0
+
+# Snowflake
+snowflake-connector-python>=3.6.0
+snowflake-sqlalchemy>=1.5.0
+
+# DBT
+dbt-core>=1.7.0
+dbt-snowflake>=1.7.0
+
+# Utilitaires
+python-dotenv>=1.0.0

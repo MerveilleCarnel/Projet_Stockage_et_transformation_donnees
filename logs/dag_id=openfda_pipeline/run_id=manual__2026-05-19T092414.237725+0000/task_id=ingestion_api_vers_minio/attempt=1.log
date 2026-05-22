@@ -1,0 +1,77 @@
+[2026-05-19T09:24:15.783+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: openfda_pipeline.ingestion_api_vers_minio manual__2026-05-19T09:24:14.237725+00:00 [queued]>
+[2026-05-19T09:24:15.797+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: openfda_pipeline.ingestion_api_vers_minio manual__2026-05-19T09:24:14.237725+00:00 [queued]>
+[2026-05-19T09:24:15.798+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-05-19T09:24:15.823+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): ingestion_api_vers_minio> on 2026-05-19 09:24:14.237725+00:00
+[2026-05-19T09:24:15.833+0000] {standard_task_runner.py:60} INFO - Started process 2117 to run task
+[2026-05-19T09:24:15.845+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'openfda_pipeline', 'ingestion_api_vers_minio', 'manual__2026-05-19T09:24:14.237725+00:00', '--job-id', '25', '--raw', '--subdir', 'DAGS_FOLDER/openfda_pipeline.py', '--cfg-path', '/tmp/tmpuosn31kl']
+[2026-05-19T09:24:15.852+0000] {standard_task_runner.py:88} INFO - Job 25: Subtask ingestion_api_vers_minio
+[2026-05-19T09:24:16.046+0000] {task_command.py:423} INFO - Running <TaskInstance: openfda_pipeline.ingestion_api_vers_minio manual__2026-05-19T09:24:14.237725+00:00 [running]> on host 8b572eaf7da3
+[2026-05-19T09:24:16.277+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='openfda_pipeline' AIRFLOW_CTX_TASK_ID='ingestion_api_vers_minio' AIRFLOW_CTX_EXECUTION_DATE='2026-05-19T09:24:14.237725+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-19T09:24:14.237725+00:00'
+[2026-05-19T09:24:20.550+0000] {openfda_ingestion.py:256} INFO - ============================================================
+[2026-05-19T09:24:20.552+0000] {openfda_ingestion.py:257} INFO - DÉBUT INGESTION OpenFDA — 20260519
+[2026-05-19T09:24:20.553+0000] {openfda_ingestion.py:258} INFO - ============================================================
+[2026-05-19T09:24:21.067+0000] {openfda_ingestion.py:62} INFO - Connecté à MinIO : http://minio:9000
+[2026-05-19T09:24:21.068+0000] {openfda_ingestion.py:116} INFO - Début de l'ingestion : 5000 enregistrements demandés (batches de 100)
+[2026-05-19T09:24:24.933+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=0 : 100 enregistrements récupérés
+[2026-05-19T09:24:28.347+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=100 : 100 enregistrements récupérés
+[2026-05-19T09:24:31.664+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=200 : 100 enregistrements récupérés
+[2026-05-19T09:24:35.191+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=300 : 100 enregistrements récupérés
+[2026-05-19T09:24:39.181+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=400 : 100 enregistrements récupérés
+[2026-05-19T09:24:43.100+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=500 : 100 enregistrements récupérés
+[2026-05-19T09:24:46.922+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=600 : 100 enregistrements récupérés
+[2026-05-19T09:24:50.454+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=700 : 100 enregistrements récupérés
+[2026-05-19T09:24:54.641+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=800 : 100 enregistrements récupérés
+[2026-05-19T09:24:58.405+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=900 : 100 enregistrements récupérés
+[2026-05-19T09:25:02.058+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1000 : 100 enregistrements récupérés
+[2026-05-19T09:25:07.314+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1100 : 100 enregistrements récupérés
+[2026-05-19T09:25:11.257+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1200 : 100 enregistrements récupérés
+[2026-05-19T09:25:14.904+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1300 : 100 enregistrements récupérés
+[2026-05-19T09:25:18.307+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1400 : 100 enregistrements récupérés
+[2026-05-19T09:25:21.998+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1500 : 100 enregistrements récupérés
+[2026-05-19T09:25:25.757+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1600 : 100 enregistrements récupérés
+[2026-05-19T09:25:29.827+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1700 : 100 enregistrements récupérés
+[2026-05-19T09:25:34.151+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1800 : 100 enregistrements récupérés
+[2026-05-19T09:25:37.914+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1900 : 100 enregistrements récupérés
+[2026-05-19T09:25:41.471+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=2000 : 100 enregistrements récupérés
+[2026-05-19T09:25:45.134+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=2100 : 100 enregistrements récupérés
+[2026-05-19T09:25:48.831+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=2200 : 100 enregistrements récupérés
+[2026-05-19T09:25:52.701+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=2300 : 100 enregistrements récupérés
+[2026-05-19T09:25:56.457+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=2400 : 100 enregistrements récupérés
+[2026-05-19T09:26:00.499+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=2500 : 100 enregistrements récupérés
+[2026-05-19T09:26:06.129+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=2600 : 100 enregistrements récupérés
+[2026-05-19T09:26:10.082+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=2700 : 100 enregistrements récupérés
+[2026-05-19T09:26:14.265+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=2800 : 100 enregistrements récupérés
+[2026-05-19T09:26:18.341+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=2900 : 100 enregistrements récupérés
+[2026-05-19T09:26:22.494+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=3000 : 100 enregistrements récupérés
+[2026-05-19T09:26:26.716+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=3100 : 100 enregistrements récupérés
+[2026-05-19T09:26:30.677+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=3200 : 100 enregistrements récupérés
+[2026-05-19T09:26:34.400+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=3300 : 100 enregistrements récupérés
+[2026-05-19T09:26:39.999+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=3400 : 100 enregistrements récupérés
+[2026-05-19T09:26:43.797+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=3500 : 100 enregistrements récupérés
+[2026-05-19T09:26:47.709+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=3600 : 100 enregistrements récupérés
+[2026-05-19T09:26:51.065+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=3700 : 100 enregistrements récupérés
+[2026-05-19T09:26:55.386+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=3800 : 100 enregistrements récupérés
+[2026-05-19T09:26:59.612+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=3900 : 100 enregistrements récupérés
+[2026-05-19T09:27:04.920+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=4000 : 100 enregistrements récupérés
+[2026-05-19T09:27:11.115+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=4100 : 100 enregistrements récupérés
+[2026-05-19T09:27:15.093+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=4200 : 100 enregistrements récupérés
+[2026-05-19T09:27:18.689+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=4300 : 100 enregistrements récupérés
+[2026-05-19T09:27:22.011+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=4400 : 100 enregistrements récupérés
+[2026-05-19T09:27:26.380+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=4500 : 100 enregistrements récupérés
+[2026-05-19T09:27:31.146+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=4600 : 100 enregistrements récupérés
+[2026-05-19T09:27:34.954+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=4700 : 100 enregistrements récupérés
+[2026-05-19T09:27:38.256+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=4800 : 100 enregistrements récupérés
+[2026-05-19T09:27:42.005+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=4900 : 100 enregistrements récupérés
+[2026-05-19T09:27:42.016+0000] {openfda_ingestion.py:134} INFO - Total récupéré : 5000 enregistrements
+[2026-05-19T09:27:42.019+0000] {openfda_ingestion.py:271} INFO - Aplatissement des enregistrements JSON...
+[2026-05-19T09:27:42.258+0000] {openfda_ingestion.py:222} INFO - DataFrame créé : 5000 lignes × 21 colonnes
+[2026-05-19T09:27:42.376+0000] {openfda_ingestion.py:244} INFO - ✅ Fichier Parquet uploadé : s3://openfda-datalake/raw/year=2026/month=05/day=19/adverse_events_20260519.parquet
+[2026-05-19T09:27:42.377+0000] {openfda_ingestion.py:245} INFO -    Taille : 148.3 KB
+[2026-05-19T09:27:42.380+0000] {openfda_ingestion.py:277} INFO - ============================================================
+[2026-05-19T09:27:42.381+0000] {openfda_ingestion.py:278} INFO - INGESTION TERMINÉE — 5000 enregistrements
+[2026-05-19T09:27:42.382+0000] {openfda_ingestion.py:279} INFO - Fichier : s3://openfda-datalake/raw/year=2026/month=05/day=19/adverse_events_20260519.parquet
+[2026-05-19T09:27:42.382+0000] {openfda_ingestion.py:280} INFO - ============================================================
+[2026-05-19T09:27:42.535+0000] {python.py:201} INFO - Done. Returned value was: {'records_count': 5000, 's3_key': 'raw/year=2026/month=05/day=19/adverse_events_20260519.parquet', 'run_date': '20260519'}
+[2026-05-19T09:27:42.615+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=openfda_pipeline, task_id=ingestion_api_vers_minio, execution_date=20260519T092414, start_date=20260519T092415, end_date=20260519T092742
+[2026-05-19T09:27:42.713+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-05-19T09:27:42.806+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

@@ -1,0 +1,26 @@
+name: 'openfda_dbt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'openfda_dbt'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  openfda_dbt:
+    staging:
+      +schema: RAW
+      +materialized: view
+    marts:
+      +schema: ANALYTICS
+      +materialized: table

@@ -1,0 +1,177 @@
+[2026-05-19T09:32:23.902+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: openfda_pipeline.traitement_spark manual__2026-05-19T09:24:14.237725+00:00 [queued]>
+[2026-05-19T09:32:23.918+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: openfda_pipeline.traitement_spark manual__2026-05-19T09:24:14.237725+00:00 [queued]>
+[2026-05-19T09:32:23.919+0000] {taskinstance.py:2170} INFO - Starting attempt 2 of 3
+[2026-05-19T09:32:23.943+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): traitement_spark> on 2026-05-19 09:24:14.237725+00:00
+[2026-05-19T09:32:23.950+0000] {standard_task_runner.py:60} INFO - Started process 2335 to run task
+[2026-05-19T09:32:23.958+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'openfda_pipeline', 'traitement_spark', 'manual__2026-05-19T09:24:14.237725+00:00', '--job-id', '28', '--raw', '--subdir', 'DAGS_FOLDER/openfda_pipeline.py', '--cfg-path', '/tmp/tmpmbu4zi9z']
+[2026-05-19T09:32:23.962+0000] {standard_task_runner.py:88} INFO - Job 28: Subtask traitement_spark
+[2026-05-19T09:32:24.068+0000] {task_command.py:423} INFO - Running <TaskInstance: openfda_pipeline.traitement_spark manual__2026-05-19T09:24:14.237725+00:00 [running]> on host 8b572eaf7da3
+[2026-05-19T09:32:24.229+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='openfda_pipeline' AIRFLOW_CTX_TASK_ID='traitement_spark' AIRFLOW_CTX_EXECUTION_DATE='2026-05-19T09:24:14.237725+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-19T09:24:14.237725+00:00'
+[2026-05-19T09:32:28.177+0000] {logging_mixin.py:188} INFO - :: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+[2026-05-19T09:32:28.369+0000] {logging_mixin.py:188} INFO - Ivy Default Cache set to: /home/spark/.ivy2/cache
+[2026-05-19T09:32:28.371+0000] {logging_mixin.py:188} INFO - The jars for the packages stored in: /home/spark/.ivy2/jars
+[2026-05-19T09:32:28.376+0000] {logging_mixin.py:188} INFO - org.apache.hadoop#hadoop-aws added as a dependency
+[2026-05-19T09:32:28.377+0000] {logging_mixin.py:188} INFO - com.amazonaws#aws-java-sdk-bundle added as a dependency
+[2026-05-19T09:32:28.377+0000] {logging_mixin.py:188} INFO - :: resolving dependencies :: org.apache.spark#spark-submit-parent-e22ef909-71b7-4984-beba-be760f633e00;1.0
+[2026-05-19T09:32:28.384+0000] {logging_mixin.py:188} INFO - 	confs: [default]
+[2026-05-19T09:32:32.071+0000] {logging_mixin.py:188} INFO - 	found org.apache.hadoop#hadoop-aws;3.3.4 in central
+[2026-05-19T09:32:32.920+0000] {logging_mixin.py:188} INFO - 	found com.amazonaws#aws-java-sdk-bundle;1.12.262 in central
+[2026-05-19T09:32:34.248+0000] {logging_mixin.py:188} INFO - 	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in central
+[2026-05-19T09:32:34.315+0000] {logging_mixin.py:188} INFO - downloading https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar ...
+[2026-05-19T09:32:34.491+0000] {logging_mixin.py:188} INFO - 	[SUCCESSFUL ] org.apache.hadoop#hadoop-aws;3.3.4!hadoop-aws.jar (197ms)
+[2026-05-19T09:32:34.517+0000] {logging_mixin.py:188} INFO - downloading https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar ...
+[2026-05-19T09:33:03.320+0000] {logging_mixin.py:188} INFO - 	[SUCCESSFUL ] com.amazonaws#aws-java-sdk-bundle;1.12.262!aws-java-sdk-bundle.jar (28830ms)
+[2026-05-19T09:33:03.376+0000] {logging_mixin.py:188} INFO - downloading https://repo1.maven.org/maven2/org/wildfly/openssl/wildfly-openssl/1.0.7.Final/wildfly-openssl-1.0.7.Final.jar ...
+[2026-05-19T09:33:03.488+0000] {logging_mixin.py:188} INFO - 	[SUCCESSFUL ] org.wildfly.openssl#wildfly-openssl;1.0.7.Final!wildfly-openssl.jar (149ms)
+[2026-05-19T09:33:03.495+0000] {logging_mixin.py:188} INFO - :: resolution report :: resolve 5908ms :: artifacts dl 29200ms
+[2026-05-19T09:33:03.501+0000] {logging_mixin.py:188} INFO - 	:: modules in use:
+[2026-05-19T09:33:03.506+0000] {logging_mixin.py:188} INFO - 	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+[2026-05-19T09:33:03.507+0000] {logging_mixin.py:188} INFO - 	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+[2026-05-19T09:33:03.508+0000] {logging_mixin.py:188} INFO - 	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+[2026-05-19T09:33:03.509+0000] {logging_mixin.py:188} INFO - 	---------------------------------------------------------------------
+[2026-05-19T09:33:03.510+0000] {logging_mixin.py:188} INFO - 	|                  |            modules            ||   artifacts   |
+[2026-05-19T09:33:03.511+0000] {logging_mixin.py:188} INFO - 	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+[2026-05-19T09:33:03.512+0000] {logging_mixin.py:188} INFO - 	---------------------------------------------------------------------
+[2026-05-19T09:33:03.513+0000] {logging_mixin.py:188} INFO - 	|      default     |   3   |   3   |   3   |   0   ||   3   |   3   |
+[2026-05-19T09:33:03.514+0000] {logging_mixin.py:188} INFO - 	---------------------------------------------------------------------
+[2026-05-19T09:33:03.521+0000] {logging_mixin.py:188} INFO - :: retrieving :: org.apache.spark#spark-submit-parent-e22ef909-71b7-4984-beba-be760f633e00
+[2026-05-19T09:33:03.523+0000] {logging_mixin.py:188} INFO - 	confs: [default]
+[2026-05-19T09:33:05.888+0000] {logging_mixin.py:188} INFO - 	3 artifacts copied, 0 already retrieved (275421kB/2377ms)
+[2026-05-19T09:33:06.334+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:06 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-05-19T09:33:08.038+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:08,036 [INFO] ============================================================
+[2026-05-19T09:33:08.040+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:08,036 [INFO] DÉBUT JOB SPARK — 20260519
+[2026-05-19T09:33:08.041+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:08,036 [INFO] ============================================================
+[2026-05-19T09:33:08.371+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO SparkContext: Running Spark version 3.5.0
+[2026-05-19T09:33:08.372+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+[2026-05-19T09:33:08.373+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO SparkContext: Java version 11.0.20.1
+[2026-05-19T09:33:08.480+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO ResourceUtils: ==============================================================
+[2026-05-19T09:33:08.486+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO ResourceUtils: No custom resources configured for spark.driver.
+[2026-05-19T09:33:08.487+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO ResourceUtils: ==============================================================
+[2026-05-19T09:33:08.488+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO SparkContext: Submitted application: OpenFDA_Cleaning_Enrichment
+[2026-05-19T09:33:08.538+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+[2026-05-19T09:33:08.561+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO ResourceProfile: Limiting resource is cpu
+[2026-05-19T09:33:08.564+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO ResourceProfileManager: Added ResourceProfile id: 0
+[2026-05-19T09:33:08.707+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO SecurityManager: Changing view acls to: spark
+[2026-05-19T09:33:08.714+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO SecurityManager: Changing modify acls to: spark
+[2026-05-19T09:33:08.715+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO SecurityManager: Changing view acls groups to:
+[2026-05-19T09:33:08.717+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO SecurityManager: Changing modify acls groups to:
+[2026-05-19T09:33:08.719+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:08 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+[2026-05-19T09:33:09.443+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:09 INFO Utils: Successfully started service 'sparkDriver' on port 44103.
+[2026-05-19T09:33:09.532+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:09 INFO SparkEnv: Registering MapOutputTracker
+[2026-05-19T09:33:09.610+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:09 INFO SparkEnv: Registering BlockManagerMaster
+[2026-05-19T09:33:09.652+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:09 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+[2026-05-19T09:33:09.653+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:09 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+[2026-05-19T09:33:09.661+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:09 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+[2026-05-19T09:33:09.719+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:09 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-96965b9b-76dc-4af8-84d3-1764e8f75dd2
+[2026-05-19T09:33:09.752+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:09 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+[2026-05-19T09:33:09.780+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:09 INFO SparkEnv: Registering OutputCommitCoordinator
+[2026-05-19T09:33:09.975+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:09 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+[2026-05-19T09:33:10.061+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:10 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+[2026-05-19T09:33:10.119+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:10 INFO SparkContext: Added JAR file:///home/spark/.ivy2/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar at spark://66580982426d:44103/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar with timestamp 1779183188354
+[2026-05-19T09:33:10.120+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:10 INFO SparkContext: Added JAR file:///home/spark/.ivy2/jars/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar at spark://66580982426d:44103/jars/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar with timestamp 1779183188354
+[2026-05-19T09:33:10.120+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:10 INFO SparkContext: Added JAR file:///home/spark/.ivy2/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar at spark://66580982426d:44103/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar with timestamp 1779183188354
+[2026-05-19T09:33:10.123+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:10 INFO SparkContext: Added file file:///home/spark/.ivy2/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar at file:///home/spark/.ivy2/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar with timestamp 1779183188354
+[2026-05-19T09:33:10.126+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:10 INFO Utils: Copying /home/spark/.ivy2/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/org.apache.hadoop_hadoop-aws-3.3.4.jar
+[2026-05-19T09:33:10.147+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:10 INFO SparkContext: Added file file:///home/spark/.ivy2/jars/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar at file:///home/spark/.ivy2/jars/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar with timestamp 1779183188354
+[2026-05-19T09:33:10.148+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:10 INFO Utils: Copying /home/spark/.ivy2/jars/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar
+[2026-05-19T09:33:11.308+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:11 INFO SparkContext: Added file file:///home/spark/.ivy2/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar at file:///home/spark/.ivy2/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar with timestamp 1779183188354
+[2026-05-19T09:33:11.311+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:11 INFO Utils: Copying /home/spark/.ivy2/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar
+[2026-05-19T09:33:11.422+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:11 INFO Executor: Starting executor ID driver on host 66580982426d
+[2026-05-19T09:33:11.423+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:11 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+[2026-05-19T09:33:11.424+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:11 INFO Executor: Java version 11.0.20.1
+[2026-05-19T09:33:11.434+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:11 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+[2026-05-19T09:33:11.438+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:11 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@5b8daebc for default.
+[2026-05-19T09:33:11.457+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:11 INFO Executor: Fetching file:///home/spark/.ivy2/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar with timestamp 1779183188354
+[2026-05-19T09:33:11.490+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:11 INFO Utils: /home/spark/.ivy2/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar has been previously copied to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/org.apache.hadoop_hadoop-aws-3.3.4.jar
+[2026-05-19T09:33:11.498+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:11 INFO Executor: Fetching file:///home/spark/.ivy2/jars/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar with timestamp 1779183188354
+[2026-05-19T09:33:12.164+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:12 INFO Utils: /home/spark/.ivy2/jars/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar has been previously copied to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar
+[2026-05-19T09:33:12.188+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:12 INFO Executor: Fetching file:///home/spark/.ivy2/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar with timestamp 1779183188354
+[2026-05-19T09:33:12.191+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:12 INFO Utils: /home/spark/.ivy2/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar has been previously copied to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar
+[2026-05-19T09:33:12.225+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:12 INFO Executor: Fetching spark://66580982426d:44103/jars/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar with timestamp 1779183188354
+[2026-05-19T09:33:12.365+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:12 INFO TransportClientFactory: Successfully created connection to 66580982426d/172.25.0.4:44103 after 95 ms (0 ms spent in bootstraps)
+[2026-05-19T09:33:12.389+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:12 INFO Utils: Fetching spark://66580982426d:44103/jars/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/fetchFileTemp15617647778877105401.tmp
+[2026-05-19T09:33:16.263+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Utils: /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/fetchFileTemp15617647778877105401.tmp has been previously copied to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar
+[2026-05-19T09:33:16.341+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Executor: Adding file:/tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/com.amazonaws_aws-java-sdk-bundle-1.12.262.jar to class loader default
+[2026-05-19T09:33:16.342+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Executor: Fetching spark://66580982426d:44103/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar with timestamp 1779183188354
+[2026-05-19T09:33:16.343+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Utils: Fetching spark://66580982426d:44103/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/fetchFileTemp7874360479275207895.tmp
+[2026-05-19T09:33:16.355+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Utils: /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/fetchFileTemp7874360479275207895.tmp has been previously copied to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/org.apache.hadoop_hadoop-aws-3.3.4.jar
+[2026-05-19T09:33:16.365+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Executor: Adding file:/tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/org.apache.hadoop_hadoop-aws-3.3.4.jar to class loader default
+[2026-05-19T09:33:16.375+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Executor: Fetching spark://66580982426d:44103/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar with timestamp 1779183188354
+[2026-05-19T09:33:16.376+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Utils: Fetching spark://66580982426d:44103/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/fetchFileTemp10584635224702147333.tmp
+[2026-05-19T09:33:16.381+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Utils: /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/fetchFileTemp10584635224702147333.tmp has been previously copied to /tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar
+[2026-05-19T09:33:16.389+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Executor: Adding file:/tmp/spark-2e5baa06-9f2c-4d89-82b1-023ad5031052/userFiles-cb1528da-7dd6-4760-b2d5-bc3a5e8d1cbf/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar to class loader default
+[2026-05-19T09:33:16.413+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 35095.
+[2026-05-19T09:33:16.414+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO NettyBlockTransferService: Server created on 66580982426d:35095
+[2026-05-19T09:33:16.416+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+[2026-05-19T09:33:16.439+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 66580982426d, 35095, None)
+[2026-05-19T09:33:16.447+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO BlockManagerMasterEndpoint: Registering block manager 66580982426d:35095 with 434.4 MiB RAM, BlockManagerId(driver, 66580982426d, 35095, None)
+[2026-05-19T09:33:16.451+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 66580982426d, 35095, None)
+[2026-05-19T09:33:16.453+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:16 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 66580982426d, 35095, None)
+[2026-05-19T09:33:17.503+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:17,501 [INFO] Session Spark créée avec succès
+[2026-05-19T09:33:17.507+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:17,501 [INFO] Lecture des données brutes depuis : s3a://openfda-datalake/raw/
+[2026-05-19T09:33:19.888+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:19 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+[2026-05-19T09:33:29.366+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:29,364 [INFO] Données brutes : 20000 lignes × 24 colonnes
+[2026-05-19T09:33:29.374+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:29,365 [INFO] Début du nettoyage...
+[2026-05-19T09:33:33.614+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:33,608 [INFO]   Après déduplication : 5000 lignes (supprimé 15000)
+[2026-05-19T09:33:36.593+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:36,586 [INFO]   Après nettoyage : 5000 lignes
+[2026-05-19T09:33:36.595+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:36,586 [INFO] Début de l'enrichissement...
+[2026-05-19T09:33:37.291+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:37,286 [INFO]   Enrichissement terminé : 36 colonnes
+[2026-05-19T09:33:37.292+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:37,287 [INFO] ==================================================
+[2026-05-19T09:33:37.293+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:37,287 [INFO] STATISTIQUES DE QUALITÉ
+[2026-05-19T09:33:37.294+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:37,288 [INFO] ==================================================
+[2026-05-19T09:33:38.126+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:38,125 [INFO] Total lignes      : 5000
+[2026-05-19T09:33:38.128+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:38,125 [INFO] Total colonnes    : 36
+[2026-05-19T09:33:39.123+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:39,115 [INFO]   report_id                      : 100.0% rempli (5000/5000)
+[2026-05-19T09:33:41.882+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:41,880 [INFO]   drug_name_clean                : 100.0% rempli (5000/5000)
+[2026-05-19T09:33:43.328+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:43,318 [INFO]   reaction_primary_clean         : 100.0% rempli (5000/5000)
+[2026-05-19T09:33:45.639+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:45,628 [INFO]   patient_age                    : 71.8% rempli (3591/5000)
+[2026-05-19T09:33:46.987+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:46,980 [INFO]   patient_sex_label              : 100.0% rempli (5000/5000)
+[2026-05-19T09:33:48.213+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:48,209 [INFO]   is_serious                     : 100.0% rempli (5000/5000)
+[2026-05-19T09:33:48.219+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:48,209 [INFO]
+[2026-05-19T09:33:48.221+0000] {logging_mixin.py:188} INFO - Distribution par sexe :
+[2026-05-19T09:33:50.997+0000] {logging_mixin.py:188} INFO - +-----------------+-----+
+[2026-05-19T09:33:50.998+0000] {logging_mixin.py:188} INFO - |patient_sex_label|count|
+[2026-05-19T09:33:50.999+0000] {logging_mixin.py:188} INFO - +-----------------+-----+
+[2026-05-19T09:33:51.001+0000] {logging_mixin.py:188} INFO - |           Female| 3197|
+[2026-05-19T09:33:51.001+0000] {logging_mixin.py:188} INFO - |          Unknown|  334|
+[2026-05-19T09:33:51.004+0000] {logging_mixin.py:188} INFO - |             Male| 1469|
+[2026-05-19T09:33:51.005+0000] {logging_mixin.py:188} INFO - +-----------------+-----+
+[2026-05-19T09:33:51.006+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:50,994 [INFO] Distribution par gravité :
+[2026-05-19T09:33:52.229+0000] {logging_mixin.py:188} INFO - +----------+-----+
+[2026-05-19T09:33:52.230+0000] {logging_mixin.py:188} INFO - |is_serious|count|
+[2026-05-19T09:33:52.231+0000] {logging_mixin.py:188} INFO - +----------+-----+
+[2026-05-19T09:33:52.232+0000] {logging_mixin.py:188} INFO - |      true| 2530|
+[2026-05-19T09:33:52.233+0000] {logging_mixin.py:188} INFO - |     false| 2470|
+[2026-05-19T09:33:52.234+0000] {logging_mixin.py:188} INFO - +----------+-----+
+[2026-05-19T09:33:52.235+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:52,227 [INFO] Top 5 médicaments :
+[2026-05-19T09:33:53.416+0000] {logging_mixin.py:188} INFO - +---------------+-----+
+[2026-05-19T09:33:53.422+0000] {logging_mixin.py:188} INFO - |drug_name_clean|count|
+[2026-05-19T09:33:53.423+0000] {logging_mixin.py:188} INFO - +---------------+-----+
+[2026-05-19T09:33:53.424+0000] {logging_mixin.py:188} INFO - |       LETAIRIS| 1235|
+[2026-05-19T09:33:53.425+0000] {logging_mixin.py:188} INFO - |        LIPITOR|  272|
+[2026-05-19T09:33:53.425+0000] {logging_mixin.py:188} INFO - |      TECFIDERA|  188|
+[2026-05-19T09:33:53.426+0000] {logging_mixin.py:188} INFO - |         JAKAFI|  169|
+[2026-05-19T09:33:53.427+0000] {logging_mixin.py:188} INFO - |       DEPAKOTE|  110|
+[2026-05-19T09:33:53.427+0000] {logging_mixin.py:188} INFO - +---------------+-----+
+[2026-05-19T09:33:53.428+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:53,411 [INFO] Top 5 réactions :
+[2026-05-19T09:33:54.565+0000] {logging_mixin.py:188} INFO - +----------------------+-----+
+[2026-05-19T09:33:54.569+0000] {logging_mixin.py:188} INFO - |reaction_primary_clean|count|
+[2026-05-19T09:33:54.571+0000] {logging_mixin.py:188} INFO - +----------------------+-----+
+[2026-05-19T09:33:54.573+0000] {logging_mixin.py:188} INFO - |  TYPE 2 DIABETES M...|  248|
+[2026-05-19T09:33:54.574+0000] {logging_mixin.py:188} INFO - |                 DEATH|  156|
+[2026-05-19T09:33:54.575+0000] {logging_mixin.py:188} INFO - |      DRUG INEFFECTIVE|  127|
+[2026-05-19T09:33:54.577+0000] {logging_mixin.py:188} INFO - |              DYSPNOEA|  125|
+[2026-05-19T09:33:54.578+0000] {logging_mixin.py:188} INFO - |              OVERDOSE|   98|
+[2026-05-19T09:33:54.578+0000] {logging_mixin.py:188} INFO - +----------------------+-----+
+[2026-05-19T09:33:54.579+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:33:54,562 [INFO] Écriture des données traitées vers : s3a://openfda-datalake/processed/year=2026/month=05/
+[2026-05-19T09:33:55.081+0000] {logging_mixin.py:188} INFO - 26/05/19 09:33:55 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[2026-05-19T09:34:00.229+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:34:00,226 [INFO] ✅ Données traitées sauvegardées : s3a://openfda-datalake/processed/year=2026/month=05/
+[2026-05-19T09:34:00.231+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:34:00,227 [INFO] ============================================================
+[2026-05-19T09:34:00.232+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:34:00,227 [INFO] JOB SPARK TERMINÉ AVEC SUCCÈS
+[2026-05-19T09:34:00.235+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:34:00,230 [INFO] Output : s3a://openfda-datalake/processed/year=2026/month=05/
+[2026-05-19T09:34:00.238+0000] {logging_mixin.py:188} INFO - 2026-05-19 09:34:00,230 [INFO] ============================================================
+[2026-05-19T09:34:01.081+0000] {logging_mixin.py:188} INFO - ✅ Job Spark terminé avec succès !
+[2026-05-19T09:34:01.082+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-05-19T09:34:01.105+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=openfda_pipeline, task_id=traitement_spark, execution_date=20260519T092414, start_date=20260519T093223, end_date=20260519T093401
+[2026-05-19T09:34:01.195+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-05-19T09:34:01.280+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

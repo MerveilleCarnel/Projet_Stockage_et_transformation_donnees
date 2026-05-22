@@ -1,0 +1,45 @@
+[2026-05-21T09:51:41.134+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: openfda_pipeline.ingestion_api_vers_minio scheduled__2026-05-20T06:00:00+00:00 [queued]>
+[2026-05-21T09:51:41.179+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: openfda_pipeline.ingestion_api_vers_minio scheduled__2026-05-20T06:00:00+00:00 [queued]>
+[2026-05-21T09:51:41.180+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-05-21T09:51:41.263+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): ingestion_api_vers_minio> on 2026-05-20 06:00:00+00:00
+[2026-05-21T09:51:41.286+0000] {standard_task_runner.py:60} INFO - Started process 10662 to run task
+[2026-05-21T09:51:41.295+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'openfda_pipeline', 'ingestion_api_vers_minio', 'scheduled__2026-05-20T06:00:00+00:00', '--job-id', '52', '--raw', '--subdir', 'DAGS_FOLDER/openfda_pipeline.py', '--cfg-path', '/tmp/tmpg74z4dk1']
+[2026-05-21T09:51:41.300+0000] {standard_task_runner.py:88} INFO - Job 52: Subtask ingestion_api_vers_minio
+[2026-05-21T09:51:41.597+0000] {task_command.py:423} INFO - Running <TaskInstance: openfda_pipeline.ingestion_api_vers_minio scheduled__2026-05-20T06:00:00+00:00 [running]> on host ec373d8a7490
+[2026-05-21T09:51:42.098+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='openfda_pipeline' AIRFLOW_CTX_TASK_ID='ingestion_api_vers_minio' AIRFLOW_CTX_EXECUTION_DATE='2026-05-20T06:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-05-20T06:00:00+00:00'
+[2026-05-21T09:51:45.571+0000] {openfda_ingestion.py:256} INFO - ============================================================
+[2026-05-21T09:51:45.572+0000] {openfda_ingestion.py:257} INFO - DÉBUT INGESTION OpenFDA — 20260521
+[2026-05-21T09:51:45.573+0000] {openfda_ingestion.py:258} INFO - ============================================================
+[2026-05-21T09:51:45.950+0000] {openfda_ingestion.py:62} INFO - Connecté à MinIO : http://minio:9000
+[2026-05-21T09:51:45.951+0000] {openfda_ingestion.py:116} INFO - Début de l'ingestion : 5000 enregistrements demandés (batches de 100)
+[2026-05-21T09:51:49.844+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=0 : 100 enregistrements récupérés
+[2026-05-21T09:51:53.508+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=100 : 100 enregistrements récupérés
+[2026-05-21T09:51:58.600+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=200 : 100 enregistrements récupérés
+[2026-05-21T09:52:02.627+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=300 : 100 enregistrements récupérés
+[2026-05-21T09:52:06.698+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=400 : 100 enregistrements récupérés
+[2026-05-21T09:52:11.136+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=500 : 100 enregistrements récupérés
+[2026-05-21T09:52:16.205+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=600 : 100 enregistrements récupérés
+[2026-05-21T09:52:20.348+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=700 : 100 enregistrements récupérés
+[2026-05-21T09:52:24.859+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=800 : 100 enregistrements récupérés
+[2026-05-21T09:52:28.946+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=900 : 100 enregistrements récupérés
+[2026-05-21T09:52:33.132+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1000 : 100 enregistrements récupérés
+[2026-05-21T09:52:36.395+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1100 : 100 enregistrements récupérés
+[2026-05-21T09:52:40.363+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1200 : 100 enregistrements récupérés
+[2026-05-21T09:52:43.698+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1300 : 100 enregistrements récupérés
+[2026-05-21T09:52:47.377+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1400 : 100 enregistrements récupérés
+[2026-05-21T09:53:12.258+0000] {openfda_ingestion.py:92} INFO -   → Batch skip=1500 : 100 enregistrements récupérés
+[2026-05-21T09:53:43.975+0000] {openfda_ingestion.py:99} ERROR - Timeout sur le batch skip=1600
+[2026-05-21T09:53:43.978+0000] {openfda_ingestion.py:123} WARNING - Batch vide à skip=1600, arrêt de la pagination.
+[2026-05-21T09:53:43.979+0000] {openfda_ingestion.py:134} INFO - Total récupéré : 1600 enregistrements
+[2026-05-21T09:53:43.980+0000] {openfda_ingestion.py:271} INFO - Aplatissement des enregistrements JSON...
+[2026-05-21T09:53:44.114+0000] {openfda_ingestion.py:222} INFO - DataFrame créé : 1600 lignes × 21 colonnes
+[2026-05-21T09:53:44.479+0000] {openfda_ingestion.py:244} INFO - ✅ Fichier Parquet uploadé : s3://openfda-datalake/raw/year=2026/month=05/day=21/adverse_events_20260521.parquet
+[2026-05-21T09:53:44.480+0000] {openfda_ingestion.py:245} INFO -    Taille : 61.7 KB
+[2026-05-21T09:53:44.483+0000] {openfda_ingestion.py:277} INFO - ============================================================
+[2026-05-21T09:53:44.485+0000] {openfda_ingestion.py:278} INFO - INGESTION TERMINÉE — 1600 enregistrements
+[2026-05-21T09:53:44.486+0000] {openfda_ingestion.py:279} INFO - Fichier : s3://openfda-datalake/raw/year=2026/month=05/day=21/adverse_events_20260521.parquet
+[2026-05-21T09:53:44.487+0000] {openfda_ingestion.py:280} INFO - ============================================================
+[2026-05-21T09:53:44.672+0000] {python.py:201} INFO - Done. Returned value was: {'records_count': 1600, 's3_key': 'raw/year=2026/month=05/day=21/adverse_events_20260521.parquet', 'run_date': '20260521'}
+[2026-05-21T09:53:44.727+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=openfda_pipeline, task_id=ingestion_api_vers_minio, execution_date=20260520T060000, start_date=20260521T095141, end_date=20260521T095344
+[2026-05-21T09:53:44.804+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-05-21T09:53:44.893+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
